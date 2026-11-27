@@ -1,0 +1,34 @@
+# Raw licensed / copyrighted source files (never committed)
+*.RRF
+*.rrf
+*.pdf
+*.PDF
+*.nq
+*.nq.gz
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Large generated archives & multi-GB RDF outputs (published via GitHub Releases)
+*.zip
+*.tgz
+*.tar.gz
+05-page-mentions/output/knowledge_graph_page_mentions.nt
+05-page-mentions/output/page_mention_alignments.nt
+05-page-mentions/output/concepts.nt
+05-page-mentions/output/per_document/
+05-page-mentions/work/runs/*/data/
+03-json-knowledge-graph-output/
+level4-json/level4-dataset-full/
+
+# Python / OS / secrets
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.pem
+*.key
+.DS_Store
+Thumbs.db
