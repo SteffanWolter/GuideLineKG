@@ -1,0 +1,33 @@
+{
+ "input_files": 3264,
+ "attempted_in_this_run": 2544,
+ "mapped_in_this_run": 2525,
+ "per_unit_files": 3245,
+ "join_broken_lines": false,
+ "files_with_joined_line_breaks": {},
+ "failed": {
+  "su_0a5b07262fb6deaea1305147b46e84b8a0e692c3bf4e3b142d88ada7ab765548_p0010.json": "ParserError: Invalid line: \"Types of ",
+  "su_0a5b07262fb6deaea1305147b46e84b8a0e692c3bf4e3b142d88ada7ab765548_p0016.json": "ParserError: Invalid line: \"Drinks (follow your ",
+  "su_14674ef2d4b3549e6e37c8d0c252638c908c429685fd1e0b21eee935b6731acf_p0008.json": "ParserError: Invalid line: \"Die R\u00fcckprogrammierung unterschei-",
+  "su_58f849907b52e99bd23af800f8d763a8229c9f259761916e6f9cd2caf9fafd1d_p0026.json": "ParserError: Invalid line: \"secondary analyses of",
+  "su_58f849907b52e99bd23af800f8d763a8229c9f259761916e6f9cd2caf9fafd1d_p0051.json": "ParserError: Invalid line: \"If",
+  "su_58f849907b52e99bd23af800f8d763a8229c9f259761916e6f9cd2caf9fafd1d_p0074.json": "ParserError: Invalid line: \"When episodes are",
+  "su_66b005a6484e5a6e96e40015102d69efc8bc0d0cc9a2a807f86d748d49b3068d_p0018.json": "ParserError: Invalid line: \"Right ventricular thinning or fatty replacement on imaging ",
+  "su_66b005a6484e5a6e96e40015102d69efc8bc0d0cc9a2a807f86d748d49b3068d_p0032.json": "ParserError: Invalid line: \"Financial burden of HF ",
+  "su_66f14f762d9ed93be7e45532f52e341584cfa69a96a4b48ae6ab5277a1a358e7_p0033.json": "ParserError: Invalid line: \"NT-proBNP",
+  "su_6ed52cdf724db04223b4d1c2e62f3c35f6b42bc19bc5e3198277d681d47e1eb9_p0006.json": "ParserError: Invalid line: \"Major inclusion",
+  "su_6ed52cdf724db04223b4d1c2e62f3c35f6b42bc19bc5e3198277d681d47e1eb9_p0008.json": "ParserError: Invalid line: \"Major inclusion",
+  "su_6ed52cdf724db04223b4d1c2e62f3c35f6b42bc19bc5e3198277d681d47e1eb9_p0020.json": "ParserError: Invalid line: \"Additional criteria beyond the",
+  "su_768e18f1eeabdbc60efa436a98e404979a7b66e6f8b22133183e14bad0dcbfba_p0017.json": "ParserError: Invalid line: \"Sinus node",
+  "su_768e18f1eeabdbc60efa436a98e404979a7b66e6f8b22133183e14bad0dcbfba_p0018.json": "ParserError: Invalid line: \"Sinus",
+  "su_768e18f1eeabdbc60efa436a98e404979a7b66e6f8b22133183e14bad0dcbfba_p0046.json": "ParserError: Invalid line: \"1) High-degree or complete AVB after",
+  "su_c4cec2818f9424f122bce142c7f9975458e27f79696331be8af66a563445c58e_p0002.json": "ParserError: Invalid line: \"Kontrollieren Sie ein paar Tage vor der Abreise, ob Sie alle n\u00f6tigen Medikamente in",
+  "su_d06d4d37b9d12572838e4975f78d68ada14fd6c605ed9d3ae1fd8621d9d681c6_p0004.json": "ParserError: Invalid line: \"MEDTRONIC",
+  "su_d1710bde778e9e1be7f11ed2fef05ae0e7ef558d8677a37c27ae7f454230f712_p0081.json": "ParserError: Invalid line: \"while receiving",
+  "su_d30b2e95fb9d7d7778de8f39f87fde424e1edcdcec29e5931d37a4644749a1db_p0032.json": "ParserError: Invalid line: \"Eligibility for competitive sports involving "
+ },
+ "statements_after_rdfizer_in_this_run": 2418852,
+ "statements_after_rescope_and_enrich_in_this_run": 2431659,
+ "statements_in_per_unit_files": 3104434,
+ "seconds_mapping": 8670
+}

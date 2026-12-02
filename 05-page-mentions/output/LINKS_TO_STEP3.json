@@ -1,0 +1,24 @@
+{
+ "level4_json": {
+  "alignment_rows": 46678,
+  "semantic_units": 2101,
+  "text unit and entity found in the JSON file": 46678,
+  "entity text equals mention text": 46678
+ },
+ "step3_merged_graph": {
+  "alignment rows checked": 46678,
+  "text unit is a ds:TextUnit there": 46678,
+  "entity is a ds:ExtractedEntity there": 46678,
+  "entity label equals mention text": 46564,
+  "entity label equals mention text apart from quotation marks, backslashes and white space": 114,
+  "pages of this step": 2780,
+  "of them a ds:Page in step 3": 2777,
+  "guideline documents of this step": 204,
+  "of them a ds:Guideline in step 3": 204,
+  "of them with ds:documentKey in step 3": 204,
+  "of them with the same ds:documentKey": 204,
+  "pages of step 3 that this step does not have": 0,
+  "guideline documents of step 3 that this step does not have": 0
+ },
+ "all_links_resolve": true
+}

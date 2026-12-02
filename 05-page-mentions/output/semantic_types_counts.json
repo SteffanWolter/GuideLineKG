@@ -1,0 +1,26 @@
+{
+ "sources_in_order": [
+  "UMLS 2026AA, MRSTY.RRF"
+ ],
+ "use": {
+  "selected UMLS concepts of mentions": 201071,
+  "selected UMLS concepts of mentions with semantic type": 201071
+ },
+ "umls_concepts": 15700,
+ "umls_concepts_with_semantic_type": 15700,
+ "umls_concepts_without_semantic_type": 0,
+ "concepts_per_source": {
+  "UMLS 2026AA, MRSTY.RRF": 15700
+ },
+ "agreement_where_sources_overlap": {},
+ "semantic_types_used": 120,
+ "rows": {
+  "concept_types": 16963,
+  "semantic_types": 120
+ },
+ "types_per_concept": {
+  "1": 14579,
+  "2": 979,
+  "3": 142
+ }
+}

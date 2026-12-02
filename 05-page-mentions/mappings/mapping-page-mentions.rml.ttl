@@ -1,0 +1,110 @@
+@prefix rr:      <http://www.w3.org/ns/r2rml#> .
+@prefix rml:     <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:      <http://semweb.mmlab.be/ns/ql#> .
+@prefix ds:      <http://digistrucmed.org/> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+# The pages of one guideline document, the mentions on them and, per terminology, the concept each mention was linked to.
+#
+# Sources: the CSV files in data/, written by src/stage_from_graph.py.
+# One row is one resource or one edge, so no mapping needs a join:
+#   guidelines.csv           document_id, document_key, title, year, issuing_body, document_type, first_author, doi,
+#                            topic, updates_text
+#   guideline_languages.csv  document_id, language            (a document can have more than one language)
+#   pages.csv                page_id, document_id, page_number, page_text
+#   mentions.csv             mention_id, page_id, char_start, char_end, text
+#   alignments.csv           mention_id, semantic_unit_id, text_unit_id, entity_id
+#   accepted_umls.csv        mention_id, concept_ns, code       (the selected UMLS concept of a mention)
+#   accepted.csv             mention_id, concept_ns, code       (the selected concept of SNOMED CT, MeSH, RxNorm, LOINC, Wikidata)
+# The concepts themselves are mapped by mapping-concepts.rml.ttl.
+#
+# IRIs
+#   guideline     http://digistrucmed.org/guideline/{document_id}              as in mapping-json.rml.ttl
+#   page          http://digistrucmed.org/page/{page_id}                       as in mapping-json.rml.ttl
+#   text unit     http://digistrucmed.org/text-unit/{semantic_unit_id}/{text_unit_id}         as after src/rescope_json_ids.py of step 3
+#   entity        http://digistrucmed.org/entity-mention/{semantic_unit_id}/{entity_id}       as after src/rescope_json_ids.py of step 3
+#   page mention  http://digistrucmed.org/page-mention/{mention_id}            mention_id = <page_id>_m<number of the mention on the page>
+#   concept       http://digistrucmed.org/{concept_ns}/{code}    concept_ns = entity for a CUI or a Wikidata id, the IRI step 2
+#                                                                writes for them; snomed, mesh, rxnorm or loinc for the others
+# No value that goes into an IRI contains a slash: RDFizer percent-encodes template values.
+#
+# src/run_batch.py runs this mapping once per document, in the folder that holds the document's data/.
+#################################################################
+
+#################################################################
+# Guideline document and page
+#################################################################
+
+<#GuidelineMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/guidelines.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/guideline/{document_id}" ; rr:class ds:Guideline ] ;
+    rr:predicateObjectMap [ rr:predicate ds:documentKey ; rr:objectMap [ rml:reference "document_key" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:title ; rr:objectMap [ rml:reference "title" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:date ; rr:objectMap [ rml:reference "year" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:issuingBody ; rr:objectMap [ rml:reference "issuing_body" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:documentType ; rr:objectMap [ rml:reference "document_type" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:firstAuthor ; rr:objectMap [ rml:reference "first_author" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:doi ; rr:objectMap [ rml:reference "doi" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:topic ; rr:objectMap [ rml:reference "topic" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:updatesText ; rr:objectMap [ rml:reference "updates_text" ] ] .
+
+<#GuidelineLanguageMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/guideline_languages.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/guideline/{document_id}" ] ;
+    rr:predicateObjectMap [ rr:predicate ds:documentLanguage ; rr:objectMap [ rml:reference "language" ] ] .
+
+<#PageMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/pages.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/page/{page_id}" ; rr:class ds:Page ] ;
+    rr:predicateObjectMap [ rr:predicate ds:pageId ; rr:objectMap [ rml:reference "page_id" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:pageNumber ; rr:objectMap [ rml:reference "page_number" ; rr:datatype xsd:integer ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:pageText ; rr:objectMap [ rml:reference "page_text" ] ] .
+
+<#GuidelinePageMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/pages.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/guideline/{document_id}" ] ;
+    rr:predicateObjectMap [ rr:predicate ds:hasPage ; rr:objectMap [ rr:template "http://digistrucmed.org/page/{page_id}" ; rr:termType rr:IRI ] ] .
+
+#################################################################
+# Page mention
+#################################################################
+
+<#PageMentionMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/mentions.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/page-mention/{mention_id}" ; rr:class ds:PageMention ] ;
+    rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "text" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:charStart ; rr:objectMap [ rml:reference "char_start" ; rr:datatype xsd:integer ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:charEnd ; rr:objectMap [ rml:reference "char_end" ; rr:datatype xsd:integer ] ] .
+
+<#PageHasMentionMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/mentions.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/page/{page_id}" ] ;
+    rr:predicateObjectMap [ rr:predicate ds:hasPageMention ; rr:objectMap [ rr:template "http://digistrucmed.org/page-mention/{mention_id}" ; rr:termType rr:IRI ] ] .
+
+# The mention is the same span as an extracted entity of a text unit of step 3.
+<#MentionAlignmentMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/alignments.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/page-mention/{mention_id}" ] ;
+    rr:predicateObjectMap [ rr:predicate ds:inTextUnit ; rr:objectMap [ rr:template "http://digistrucmed.org/text-unit/{semantic_unit_id}/{text_unit_id}" ; rr:termType rr:IRI ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:alignedEntity ; rr:objectMap [ rr:template "http://digistrucmed.org/entity-mention/{semantic_unit_id}/{entity_id}" ; rr:termType rr:IRI ] ] .
+
+#################################################################
+# The UMLS concept a mention was linked to: one edge, with the property of ds-ontology-tables.ttl
+#################################################################
+
+<#AcceptedUmlsMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/accepted_umls.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/page-mention/{mention_id}" ] ;
+    rr:predicateObjectMap [ rr:predicate ds:hasAcceptedUmlsConcept ; rr:objectMap [ rr:template "http://digistrucmed.org/{concept_ns}/{code}" ; rr:termType rr:IRI ] ] .
+
+#################################################################
+# The concept of SNOMED CT, MeSH, RxNorm, LOINC or Wikidata a mention was linked to: one edge per terminology
+#################################################################
+
+<#AcceptedConceptMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/accepted.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/page-mention/{mention_id}" ] ;
+    rr:predicateObjectMap [ rr:predicate ds:hasAcceptedConcept ; rr:objectMap [ rr:template "http://digistrucmed.org/{concept_ns}/{code}" ; rr:termType rr:IRI ] ] .

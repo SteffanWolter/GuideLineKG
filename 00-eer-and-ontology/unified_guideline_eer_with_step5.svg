@@ -1,0 +1,463 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2910" height="2195" viewBox="0 0 2910 2195" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="2910" height="2195" fill="#FFFFFF"/>
+<rect x="25" y="18" width="2855" height="82" rx="10" fill="#0F172A"/>
+<text x="52" y="54" font-size="26" font-weight="700" fill="#FFFFFF">GuideLineKG — Unified EER Diagram: Base Schema (Steps 1–4) + Step 5 Ontology Extension</text>
+<text x="52" y="84" font-size="14.5" fill="#CBD5E1">Mahsa's original GuidelineEER.png (warm yellow/green/grey) and the Step 5 additions of ds-ontology-page-mentions.ttl (red): guideline pages, the mentions on them and the concept each mention was linked to in UMLS, SNOMED CT, MeSH, RxNorm, LOINC and Wikidata</text>
+<rect x="45" y="118" width="700" height="140" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="61" y="142" font-size="13" font-weight="700" fill="#0F172A">LEGEND — WHAT WAS ALREADY IN GuidelineEER.png VS. WHAT WE ADDED IN STEP 5</text>
+<rect x="61" y="156" width="32" height="20" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="101" y="171" font-size="12.5" fill="#1F2937">Existing Entity (Mahsa)</text>
+<rect x="255" y="156" width="32" height="20" fill="#FFF2CC" stroke="#D8472B" stroke-width="2.4"/>
+<text x="295" y="171" font-size="12.5" fill="#1F2937">Reused Entity, extended</text>
+<rect x="467" y="156" width="32" height="20" fill="#FBE3DC" stroke="#D8472B" stroke-width="2.2"/>
+<text x="507" y="171" font-size="12.5" font-weight="700" fill="#A32E17">NEW Class (Step 5: +6)</text>
+<polygon points="77,186 97,198 77,210 57,198" fill="#D8472B" stroke="#A32E17" stroke-width="2"/>
+<text x="105" y="203" font-size="12.5" font-weight="700" fill="#A32E17">NEW Relation (+5)</text>
+<ellipse cx="271" cy="198" rx="20" ry="11" fill="#FDF1ED" stroke="#D8472B" stroke-width="1.6"/>
+<text x="299" y="203" font-size="12.5" font-weight="700" fill="#A32E17">NEW Attr (+9)</text>
+<text x="61" y="231" font-size="11.5" fill="#475569">Bold dashed red lines = verified cross-step alignment edges (ds:inTextUnit &amp; ds:alignedEntity)</text>
+<text x="61" y="247" font-size="11.5" fill="#475569">connecting Step 5 PageMentions directly to Step 3 TextUnit &amp; ExtractedEntity nodes.</text>
+<rect x="25" y="1135" width="1215" height="1015" rx="12" fill="#FFFDF5" stroke="#C5A345" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="43" y="1161" font-size="14" font-weight="700" fill="#C5A345">STEP 3 — Level-4 Extraction Branch (Mahsa's ds-ontology-tables.ttl / mapping-json.rml.ttl — unchanged)</text>
+<rect x="1555" y="1020" width="825" height="1130" rx="12" fill="#FEF8F6" stroke="#D8472B" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="1573" y="1046" font-size="14" font-weight="700" fill="#D8472B">STEP 5 — Page Mentions and their Concepts (NEW: ds-ontology-page-mentions.ttl)</text>
+<text x="1573" y="1064" font-size="14" font-weight="700" fill="#D8472B">+6 classes, +5 object properties, +9 datatype properties</text>
+<rect x="2405" y="1080" width="480" height="700" rx="12" fill="#FEF8F6" stroke="#D8472B" stroke-width="2" stroke-dasharray="10 6"/>
+<text x="2423" y="1106" font-size="14" font-weight="700" fill="#D8472B">The other terminologies, the same way as UMLS:</text>
+<text x="2423" y="1124" font-size="14" font-weight="700" fill="#D8472B">one edge per mention and terminology</text>
+<line x1="675.0" y1="558.0" x2="255.0" y2="410.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="675.0" y1="558.0" x2="255.0" y2="443.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="675.0" y1="558.0" x2="255.0" y2="476.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="675.0" y1="558.0" x2="255.0" y2="509.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="675.0" y1="558.0" x2="255.0" y2="542.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="675.0" y1="558.0" x2="255.0" y2="575.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="675.0" y1="558.0" x2="255.0" y2="608.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="675.0" y1="558.0" x2="255.0" y2="641.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="675.0" y1="558.0" x2="255.0" y2="674.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="675.0" y1="558.0" x2="255.0" y2="707.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="985.0" y1="277.0" x2="870.0" y2="189.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="985.0" y1="277.0" x2="1115.0" y2="189.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="985.0" y1="277.0" x2="985.0" y2="384.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="982.5" y1="557.0" x2="675.0" y2="558.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="982.5" y1="557.0" x2="985.0" y2="384.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="982.5" y1="557.0" x2="1194.0" y2="474.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="982.5" y1="557.0" x2="1111.0" y2="684.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1111.0" y1="684.0" x2="927.5" y2="672.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1111.0" y1="684.0" x2="945.0" y2="732.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1551.0" y1="556.0" x2="1194.0" y2="474.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1551.0" y1="556.0" x2="1397.0" y2="408.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1551.0" y1="556.0" x2="1687.5" y2="408.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1551.0" y1="556.0" x2="1545.0" y2="259.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1551.0" y1="556.0" x2="1357.5" y2="653.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1551.0" y1="556.0" x2="1558.0" y2="664.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1551.0" y1="556.0" x2="1882.5" y2="463.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1551.0" y1="556.0" x2="2229.0" y2="561.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1397.0" y1="408.0" x2="1382.5" y2="337.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1687.5" y1="408.0" x2="1687.5" y2="337.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1882.5" y1="463.0" x2="1900.0" y2="517.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1744.0" y1="664.0" x2="1558.0" y2="664.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1744.0" y1="664.0" x2="1907.5" y2="664.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1558.0" y1="664.0" x2="1558.0" y2="743.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1558.0" y1="743.0" x2="1377.5" y2="813.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1558.0" y1="743.0" x2="1557.5" y2="813.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1558.0" y1="743.0" x2="1744.0" y2="813.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1557.5" y1="813.0" x2="1445.0" y2="887.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1557.5" y1="813.0" x2="1552.5" y2="887.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1557.5" y1="813.0" x2="1649.0" y2="887.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1545.0" y1="259.0" x2="1718.0" y2="259.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1718.0" y1="259.0" x2="2471.0" y2="131.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1718.0" y1="259.0" x2="2471.0" y2="163.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1718.0" y1="259.0" x2="2471.0" y2="195.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1718.0" y1="259.0" x2="2471.0" y2="227.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1718.0" y1="259.0" x2="2471.0" y2="259.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1718.0" y1="259.0" x2="2471.0" y2="291.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1718.0" y1="259.0" x2="2471.0" y2="323.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1718.0" y1="259.0" x2="2471.0" y2="355.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1718.0" y1="259.0" x2="2471.0" y2="387.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2233.0" y1="443.0" x2="1545.0" y2="259.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2233.0" y1="443.0" x2="2229.0" y2="561.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2229.0" y1="561.0" x2="2141.0" y2="647.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2229.0" y1="561.0" x2="2266.0" y2="647.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2459.0" y1="561.0" x2="2229.0" y2="561.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2459.0" y1="561.0" x2="2635.0" y2="413.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2459.0" y1="561.0" x2="2635.0" y2="513.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2459.0" y1="561.0" x2="2635.0" y2="613.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2459.0" y1="561.0" x2="2635.0" y2="728.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="413.0" x2="2791.0" y2="385.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="413.0" x2="2791.0" y2="413.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="413.0" x2="2791.0" y2="441.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="513.0" x2="2791.0" y2="485.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="513.0" x2="2791.0" y2="513.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="513.0" x2="2791.0" y2="541.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="613.0" x2="2791.0" y2="599.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="613.0" x2="2791.0" y2="627.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="728.0" x2="2791.0" y2="700.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="728.0" x2="2791.0" y2="728.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2635.0" y1="728.0" x2="2791.0" y2="756.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2791.0" y1="756.0" x2="2791.0" y2="803.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="675.0" y1="765.0" x2="675.0" y2="558.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="675.0" y1="765.0" x2="675.0" y2="943.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="675.0" y1="943.0" x2="455.0" y2="911.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="675.0" y1="943.0" x2="455.0" y2="943.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="675.0" y1="943.0" x2="455.0" y2="975.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="675.0" y1="943.0" x2="895.0" y2="943.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="830.0" y1="1208.0" x2="675.0" y2="943.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="830.0" y1="1208.0" x2="830.0" y2="1325.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="830.0" y1="1325.0" x2="982.5" y2="1325.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="830.0" y1="1325.0" x2="831.0" y2="1477.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="831.0" y1="1477.0" x2="955.0" y2="1384.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="831.0" y1="1477.0" x2="1020.0" y2="1432.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="831.0" y1="1477.0" x2="1012.0" y2="1540.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="831.0" y1="1477.0" x2="568.0" y2="1435.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1435.0" x2="132.0" y2="1326.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1435.0" x2="132.0" y2="1357.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1435.0" x2="132.0" y2="1388.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1435.0" x2="132.0" y2="1419.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1435.0" x2="132.0" y2="1450.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1435.0" x2="132.0" y2="1481.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1435.0" x2="132.0" y2="1512.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1435.0" x2="132.0" y2="1543.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="831.0" y1="1477.0" x2="568.0" y2="1755.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1755.0" x2="132.0" y2="1602.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1755.0" x2="132.0" y2="1636.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1755.0" x2="132.0" y2="1670.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1755.0" x2="132.0" y2="1704.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1755.0" x2="132.0" y2="1738.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1755.0" x2="132.0" y2="1772.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1755.0" x2="132.0" y2="1806.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1755.0" x2="132.0" y2="1840.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1755.0" x2="132.0" y2="1874.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="568.0" y1="1755.0" x2="132.0" y2="1908.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="831.0" y1="1477.0" x2="588.0" y2="2004.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="588.0" y1="2004.0" x2="472.0" y2="2102.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="588.0" y1="2004.0" x2="582.5" y2="2102.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="588.0" y1="2004.0" x2="687.5" y2="2102.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="831.0" y1="1477.0" x2="807.0" y2="2004.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="831.0" y1="1477.0" x2="1108.0" y2="1788.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1108.0" y1="1788.0" x2="920.0" y2="1723.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1108.0" y1="1788.0" x2="920.0" y2="1755.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1108.0" y1="1788.0" x2="920.0" y2="1787.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1108.0" y1="1788.0" x2="920.0" y2="1819.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1108.0" y1="1788.0" x2="920.0" y2="1851.5" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1670.0" y1="1190.0" x2="675.0" y2="943.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="1670.0" y1="1190.0" x2="2035.0" y2="1190.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="2035.0" y1="1190.0" x2="1855.0" y2="1098.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2035.0" y1="1190.0" x2="2035.0" y2="1098.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2035.0" y1="1190.0" x2="2215.0" y2="1098.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="1670.0" y1="1477.0" x2="2035.0" y2="1190.0" stroke="#A32E17" stroke-width="3.2" stroke-dasharray="8 4"/>
+<line x1="1670.0" y1="1477.0" x2="831.0" y2="1477.0" stroke="#A32E17" stroke-width="3.2" stroke-dasharray="8 4"/>
+<line x1="1670.0" y1="1691.0" x2="2035.0" y2="1190.0" stroke="#A32E17" stroke-width="3.2" stroke-dasharray="8 4"/>
+<line x1="1670.0" y1="1691.0" x2="1108.0" y2="1788.0" stroke="#A32E17" stroke-width="3.2" stroke-dasharray="8 4"/>
+<line x1="2035.0" y1="1440.0" x2="2035.0" y2="1190.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2035.0" y1="1440.0" x2="2035.0" y2="1670.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2035.0" y1="1670.0" x2="2263.0" y2="1729.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2035.0" y1="1670.0" x2="2263.0" y2="1761.0" stroke="#64748B" stroke-width="1.2"/>
+<line x1="2515.0" y1="1330.0" x2="2035.0" y2="1190.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="2515.0" y1="1330.0" x2="2759.0" y2="1174.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="2515.0" y1="1330.0" x2="2759.0" y2="1286.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="2515.0" y1="1330.0" x2="2759.0" y2="1398.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="2515.0" y1="1330.0" x2="2759.0" y2="1510.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="2515.0" y1="1330.0" x2="2759.0" y2="1622.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="1855.0" y1="1860.0" x2="2035.0" y2="1670.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="1855.0" y1="1860.0" x2="1855.0" y2="2050.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="1855.0" y1="2050.0" x2="2083.0" y2="2034.0" stroke="#D8472B" stroke-width="1.6"/>
+<line x1="1855.0" y1="2050.0" x2="2083.0" y2="2066.0" stroke="#64748B" stroke-width="1.2"/>
+<rect x="605" y="535" width="140" height="46" rx="3" fill="#FFF2CC" stroke="#D8472B" stroke-width="2.4"/>
+<text x="675.0" y="555.0" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Guideline</text>
+<text x="675.0" y="572.0" font-size="10" font-weight="600" text-anchor="middle" fill="#D8472B">ds:Guideline</text>
+<ellipse cx="255.0" cy="410.0" rx="76.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="255.0" y="413.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">documentKey / id</text>
+<ellipse cx="255.0" cy="443.0" rx="76.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="255.0" y="446.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">title</text>
+<ellipse cx="255.0" cy="476.0" rx="76.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="255.0" y="479.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">date</text>
+<ellipse cx="255.0" cy="509.0" rx="76.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="255.0" y="512.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">doi</text>
+<ellipse cx="255.0" cy="542.0" rx="76.0" ry="13.0" fill="#FDF1ED" stroke="#D8472B" stroke-width="1.6"/>
+<text x="255.0" y="545.8" font-size="10.8" font-weight="600" text-anchor="middle" fill="#A32E17">issuingBody</text>
+<ellipse cx="255.0" cy="575.0" rx="76.0" ry="13.0" fill="#FDF1ED" stroke="#D8472B" stroke-width="1.6"/>
+<text x="255.0" y="578.8" font-size="10.8" font-weight="600" text-anchor="middle" fill="#A32E17">documentType</text>
+<ellipse cx="255.0" cy="608.0" rx="76.0" ry="13.0" fill="#FDF1ED" stroke="#D8472B" stroke-width="1.6"/>
+<ellipse cx="255.0" cy="608.0" rx="72.5" ry="9.5" fill="none" stroke="#D8472B" stroke-width="1.1"/>
+<text x="255.0" y="611.8" font-size="10.8" font-weight="600" text-anchor="middle" fill="#A32E17">documentLanguage</text>
+<ellipse cx="255.0" cy="641.0" rx="76.0" ry="13.0" fill="#FDF1ED" stroke="#D8472B" stroke-width="1.6"/>
+<text x="255.0" y="644.8" font-size="10.8" font-weight="600" text-anchor="middle" fill="#A32E17">firstAuthor</text>
+<ellipse cx="255.0" cy="674.0" rx="76.0" ry="13.0" fill="#FDF1ED" stroke="#D8472B" stroke-width="1.6"/>
+<text x="255.0" y="677.8" font-size="10.8" font-weight="600" text-anchor="middle" fill="#A32E17">topic</text>
+<ellipse cx="255.0" cy="707.0" rx="76.0" ry="13.0" fill="#FDF1ED" stroke="#D8472B" stroke-width="1.6"/>
+<text x="255.0" y="710.8" font-size="10.8" font-weight="600" text-anchor="middle" fill="#A32E17">updatesText</text>
+<rect x="810" y="170" width="120" height="38" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="870.0" y="193.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Methodology</text>
+<rect x="1055" y="170" width="120" height="38" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1115.0" y="193.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Abbreviations</text>
+<polygon points="985.0,255 1035,277.0 985.0,299 935,277.0" fill="#D5E8D4" stroke="#6FA353" stroke-width="1.6"/>
+<text x="985.0" y="281.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1F2937">explain</text>
+<rect x="925" y="365" width="120" height="38" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="985.0" y="388.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Explanation</text>
+<polygon points="982.5,534 1035,557.0 982.5,580 930,557.0" fill="#D5E8D4" stroke="#6FA353" stroke-width="1.6"/>
+<text x="982.5" y="561.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1F2937">contains</text>
+<rect x="1125" y="455" width="138" height="38" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1194.0" y="478.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Recommendation</text>
+<rect x="1040" y="665" width="142" height="38" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1111.0" y="688.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Scientific Resource</text>
+<ellipse cx="927.5" cy="672.0" rx="47.5" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="927.5" y="675.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">doi</text>
+<ellipse cx="945.0" cy="732.0" rx="50.0" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="945.0" y="735.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">authors</text>
+<polygon points="1551.0,532 1607,556.0 1551.0,580 1495,556.0" fill="#D5E8D4" stroke="#6FA353" stroke-width="1.6"/>
+<text x="1551.0" y="560.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1F2937">recommend</text>
+<rect x="1309" y="390" width="176" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1397.0" y="412.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">ClassOfRecommendation</text>
+<ellipse cx="1382.5" cy="337.0" rx="67.5" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="1382.5" y="340.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">grade_record_id</text>
+<rect x="1620" y="390" width="135" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1687.5" y="412.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">LevelOfEvidence</text>
+<ellipse cx="1687.5" cy="337.0" rx="67.5" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="1687.5" y="340.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">grade_record_id</text>
+<rect x="1295" y="635" width="125" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1357.5" y="657.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Comorbidities</text>
+<rect x="1825" y="445" width="115" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1882.5" y="467.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Population</text>
+<ellipse cx="1900.0" cy="517.0" rx="75.0" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="1900.0" y="520.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">population_entity_ids</text>
+<rect x="1495" y="645" width="126" height="38" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1558.0" y="668.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Interventions</text>
+<polygon points="1744.0,642 1803,664.0 1744.0,686 1685,664.0" fill="#D5E8D4" stroke="#6FA353" stroke-width="1.6"/>
+<text x="1744.0" y="668.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1F2937">hasSideEffect</text>
+<rect x="1855" y="645" width="105" height="38" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1907.5" y="668.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">SideEffect</text>
+<circle cx="1558.0" cy="743.0" r="18.0" fill="#FFFFFF" stroke="#374151" stroke-width="1.6"/>
+<text x="1558.0" y="748.0" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">d</text>
+<rect x="1325" y="795" width="105" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1377.5" y="817.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">device</text>
+<rect x="1505" y="795" width="105" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1557.5" y="817.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">drugs</text>
+<rect x="1675" y="795" width="138" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1744.0" y="817.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">clinical procedures</text>
+<ellipse cx="1445.0" cy="887.0" rx="50.0" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="1445.0" y="890.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">informations</text>
+<ellipse cx="1552.5" cy="887.0" rx="47.5" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="1552.5" y="890.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">drugName</text>
+<ellipse cx="1649.0" cy="887.0" rx="39.0" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="1649.0" y="890.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">DBId</text>
+<rect x="1485" y="240" width="120" height="38" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1545.0" y="263.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Evaluation</text>
+<circle cx="1718.0" cy="259.0" r="18.0" fill="#FFFFFF" stroke="#374151" stroke-width="1.6"/>
+<text x="1718.0" y="264.0" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">d</text>
+<rect x="2390" y="118" width="162" height="26" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2471.0" y="135.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Imaging</text>
+<rect x="2390" y="150" width="162" height="26" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2471.0" y="167.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Physical Examination</text>
+<rect x="2390" y="182" width="162" height="26" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2471.0" y="199.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Laboratory Testing</text>
+<rect x="2390" y="214" width="162" height="26" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2471.0" y="231.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Biomarkers</text>
+<rect x="2390" y="246" width="162" height="26" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2471.0" y="263.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Genetic Testing</text>
+<rect x="2390" y="278" width="162" height="26" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2471.0" y="295.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Remote Monitoring</text>
+<rect x="2390" y="310" width="162" height="26" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2471.0" y="327.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Exercise Testing</text>
+<rect x="2390" y="342" width="162" height="26" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2471.0" y="359.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Invasive Evaluation</text>
+<rect x="2390" y="374" width="162" height="26" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2471.0" y="391.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Risk Score</text>
+<rect x="2170" y="540" width="118" height="42" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2229.0" y="565.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Disease</text>
+<polygon points="2233.0,420 2291,443.0 2233.0,466 2175,443.0" fill="#D5E8D4" stroke="#6FA353" stroke-width="1.6"/>
+<text x="2233.0" y="447.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1F2937">diagnosedBy</text>
+<ellipse cx="2141.0" cy="647.0" rx="36.0" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2141.0" y="650.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">id</text>
+<ellipse cx="2266.0" cy="647.0" rx="41.0" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2266.0" y="650.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">name</text>
+<polygon points="2459.0,538 2513,561.0 2459.0,584 2405,561.0" fill="#D5E8D4" stroke="#6FA353" stroke-width="1.6"/>
+<text x="2459.0" y="565.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1F2937">definedBy</text>
+<rect x="2580" y="395" width="110" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2635.0" y="417.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Type</text>
+<ellipse cx="2791.0" cy="385.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="388.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">id</text>
+<ellipse cx="2791.0" cy="413.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="416.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">TypeTitle</text>
+<ellipse cx="2791.0" cy="441.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="444.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">Criteria</text>
+<rect x="2580" y="495" width="110" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2635.0" y="517.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Stage</text>
+<ellipse cx="2791.0" cy="485.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="488.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">id</text>
+<ellipse cx="2791.0" cy="513.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="516.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">StageTitle</text>
+<ellipse cx="2791.0" cy="541.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="544.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">Criteria</text>
+<rect x="2580" y="595" width="110" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2635.0" y="617.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Symptom</text>
+<ellipse cx="2791.0" cy="599.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="602.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">id</text>
+<ellipse cx="2791.0" cy="627.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="630.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">SymptomTitle</text>
+<rect x="2580" y="710" width="110" height="36" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="2635.0" y="732.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">Cause</text>
+<ellipse cx="2791.0" cy="700.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="703.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">id</text>
+<ellipse cx="2791.0" cy="728.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="731.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">name</text>
+<ellipse cx="2791.0" cy="756.0" rx="56.0" ry="11.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2791.0" y="759.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">Type</text>
+<rect x="2718" y="790" width="146" height="26" rx="4" fill="#F8FAFC" stroke="#64748B" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="2791.0" y="807.0" font-size="10.5" font-style="italic" text-anchor="middle" fill="#334155">cardiac or noncardiac</text>
+<polygon points="675.0,740 738,765.0 675.0,790 612,765.0" fill="#D5E8D4" stroke="#6FA353" stroke-width="1.6"/>
+<text x="675.0" y="769.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1F2937">hasPage</text>
+<rect x="605" y="920" width="140" height="46" rx="3" fill="#FFF2CC" stroke="#D8472B" stroke-width="2.4"/>
+<text x="675.0" y="940.0" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">Page</text>
+<text x="675.0" y="957.0" font-size="10" font-weight="600" text-anchor="middle" fill="#D8472B">ds:Page</text>
+<ellipse cx="455.0" cy="911.0" rx="75.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="455.0" y="914.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">pageId</text>
+<ellipse cx="455.0" cy="943.0" rx="75.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="455.0" y="946.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">pageNumber</text>
+<ellipse cx="455.0" cy="975.0" rx="75.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="455.0" y="978.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">benchmark category</text>
+<ellipse cx="895.0" cy="943.0" rx="75.0" ry="13.0" fill="#FDF1ED" stroke="#D8472B" stroke-width="1.6"/>
+<text x="895.0" y="946.8" font-size="10.8" font-weight="600" text-anchor="middle" fill="#A32E17">pageText</text>
+<polygon points="830.0,1185 885,1208.0 830.0,1231 775,1208.0" fill="#D5E8D4" stroke="#6FA353" stroke-width="1.6"/>
+<text x="830.0" y="1212.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1F2937">contains</text>
+<rect x="770" y="1305" width="120" height="40" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="830.0" y="1329.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">table</text>
+<ellipse cx="982.5" cy="1325.0" rx="47.5" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="982.5" y="1328.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">title</text>
+<rect x="760" y="1455" width="142" height="44" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="831.0" y="1474.0" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">text unit</text>
+<text x="831.0" y="1491.0" font-size="10" font-weight="600" text-anchor="middle" fill="#C9A227">ds:TextUnit</text>
+<ellipse cx="955.0" cy="1384.0" rx="55.0" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="955.0" y="1387.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">unit id</text>
+<ellipse cx="1020.0" cy="1432.0" rx="60.0" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="1020.0" y="1435.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">verbatim text</text>
+<ellipse cx="1012.0" cy="1540.0" rx="67.0" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="1012.0" y="1543.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">physical block ids</text>
+<rect x="485" y="1415" width="166" height="40" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="568.0" y="1439.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">source grade records</text>
+<ellipse cx="132.0" cy="1326.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1330.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">grade_dimension</text>
+<ellipse cx="132.0" cy="1357.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1361.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">grade_record_id</text>
+<ellipse cx="132.0" cy="1388.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1392.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">grade_source_text</text>
+<ellipse cx="132.0" cy="1419.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1423.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">grading_system_name</text>
+<ellipse cx="132.0" cy="1450.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1454.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">grading_system_version</text>
+<ellipse cx="132.0" cy="1481.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1485.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">normalization_scheme</text>
+<ellipse cx="132.0" cy="1512.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1516.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">raw_grade</text>
+<ellipse cx="132.0" cy="1543.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1547.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">notes</text>
+<rect x="485" y="1735" width="166" height="40" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="568.0" y="1759.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">normative assertions</text>
+<ellipse cx="132.0" cy="1602.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1606.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">assertion id</text>
+<ellipse cx="132.0" cy="1636.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1640.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">lexical trigger family</text>
+<ellipse cx="132.0" cy="1670.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1674.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">operation</text>
+<ellipse cx="132.0" cy="1704.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1708.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">parameter_entity_ids</text>
+<ellipse cx="132.0" cy="1738.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1742.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">patient_applicability</text>
+<ellipse cx="132.0" cy="1772.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1776.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">population_entity_ids</text>
+<ellipse cx="132.0" cy="1806.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1810.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">recommendation_status</text>
+<ellipse cx="132.0" cy="1840.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<ellipse cx="132.0" cy="1840.5" rx="78.5" ry="9.0" fill="none" stroke="#6B7280" stroke-width="1.1"/>
+<text x="132.0" y="1844.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">source_grade_record_ids</text>
+<ellipse cx="132.0" cy="1874.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1878.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">source_trigger_texts</text>
+<ellipse cx="132.0" cy="1908.5" rx="82.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="132.0" y="1912.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">target_entity_ids</text>
+<rect x="530" y="1985" width="116" height="38" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="588.0" y="2008.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">locators</text>
+<ellipse cx="472.0" cy="2102.0" rx="52.0" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="472.0" y="2105.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">header path</text>
+<ellipse cx="582.5" cy="2102.0" rx="47.5" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="582.5" y="2105.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">cell index</text>
+<ellipse cx="687.5" cy="2102.0" rx="47.5" ry="12.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="687.5" y="2105.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">row index</text>
+<rect x="740" y="1985" width="134" height="38" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="807.0" y="2008.5" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">factual relations</text>
+<rect x="1030" y="1765" width="156" height="46" rx="3" fill="#FFF2CC" stroke="#C9A227" stroke-width="1.6"/>
+<text x="1108.0" y="1785.0" font-size="13" font-weight="700" text-anchor="middle" fill="#1F2937">entities</text>
+<text x="1108.0" y="1802.0" font-size="10" font-weight="600" text-anchor="middle" fill="#C9A227">ds:ExtractedEntity</text>
+<ellipse cx="920.0" cy="1723.5" rx="70.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="920.0" y="1727.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">entity id</text>
+<ellipse cx="920.0" cy="1755.5" rx="70.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="920.0" y="1759.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">entity type</text>
+<ellipse cx="920.0" cy="1787.5" rx="70.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="920.0" y="1791.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">normalization</text>
+<ellipse cx="920.0" cy="1819.5" rx="70.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="920.0" y="1823.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">span confidence</text>
+<ellipse cx="920.0" cy="1851.5" rx="70.0" ry="12.5" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="920.0" y="1855.3" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">surface form</text>
+<polygon points="1670.0,1164 1745,1190.0 1670.0,1216 1595,1190.0" fill="#D8472B" stroke="#A32E17" stroke-width="2.0"/>
+<text x="1670.0" y="1194.0" font-size="11" font-weight="700" text-anchor="middle" fill="#FFFFFF">hasPageMention</text>
+<rect x="1947" y="1166" width="176" height="48" rx="3" fill="#FBE3DC" stroke="#D8472B" stroke-width="2.2"/>
+<rect x="2089" y="1157" width="34" height="14" rx="3" fill="#D8472B"/>
+<text x="2106" y="1167.5" font-size="9" font-weight="700" text-anchor="middle" fill="#FFFFFF">NEW</text>
+<text x="2035.0" y="1187.0" font-size="13" font-weight="700" text-anchor="middle" fill="#A32E17">PageMention</text>
+<text x="2035.0" y="1204.0" font-size="10" font-weight="600" text-anchor="middle" fill="#D8472B">subClassOf ds:Mention</text>
+<ellipse cx="1855.0" cy="1098.0" rx="85.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="1855.0" y="1101.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">rdfs:label (surface text)</text>
+<ellipse cx="2035.0" cy="1098.0" rx="85.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2035.0" y="1101.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">charStart</text>
+<ellipse cx="2215.0" cy="1098.0" rx="85.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2215.0" y="1101.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">charEnd</text>
+<polygon points="1670.0,1451 1740,1477.0 1670.0,1503 1600,1477.0" fill="#A32E17" stroke="#6E1D0D" stroke-width="2.6"/>
+<text x="1670.0" y="1481.0" font-size="11" font-weight="700" text-anchor="middle" fill="#FFFFFF">inTextUnit</text>
+<polygon points="1670.0,1665 1740,1691.0 1670.0,1717 1600,1691.0" fill="#A32E17" stroke="#6E1D0D" stroke-width="2.6"/>
+<text x="1670.0" y="1695.0" font-size="11" font-weight="700" text-anchor="middle" fill="#FFFFFF">alignedEntity</text>
+<polygon points="2035.0,1412 2142,1440.0 2035.0,1468 1928,1440.0" fill="#D5E8D4" stroke="#6FA353" stroke-width="1.6"/>
+<text x="2035.0" y="1444.0" font-size="11" font-weight="600" text-anchor="middle" fill="#1F2937">hasAcceptedUmlsConcept</text>
+<rect x="1957" y="1647" width="156" height="46" rx="3" fill="#FFF2CC" stroke="#D8472B" stroke-width="2.4"/>
+<text x="2035.0" y="1667.0" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">UMLSConcept</text>
+<text x="2035.0" y="1684.0" font-size="10" font-weight="600" text-anchor="middle" fill="#D8472B">ds:UMLSConcept</text>
+<ellipse cx="2263.0" cy="1729.0" rx="83.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2263.0" y="1732.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">umlsCui</text>
+<ellipse cx="2263.0" cy="1761.0" rx="83.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2263.0" y="1764.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">umlsCanonicalName</text>
+<polygon points="2515.0,1302 2610,1330.0 2515.0,1358 2420,1330.0" fill="#D8472B" stroke="#A32E17" stroke-width="2.0"/>
+<text x="2515.0" y="1334.0" font-size="11" font-weight="700" text-anchor="middle" fill="#FFFFFF">hasAcceptedConcept</text>
+<rect x="2652" y="1150" width="214" height="48" rx="3" fill="#FBE3DC" stroke="#D8472B" stroke-width="2.2"/>
+<rect x="2832" y="1141" width="34" height="14" rx="3" fill="#D8472B"/>
+<text x="2849" y="1151.5" font-size="9" font-weight="700" text-anchor="middle" fill="#FFFFFF">NEW</text>
+<text x="2759.0" y="1171.0" font-size="13" font-weight="700" text-anchor="middle" fill="#A32E17">SnomedConcept</text>
+<text x="2759.0" y="1188.0" font-size="10" font-weight="600" text-anchor="middle" fill="#D8472B">166,692 mentions · 11,218 concepts</text>
+<rect x="2652" y="1262" width="214" height="48" rx="3" fill="#FBE3DC" stroke="#D8472B" stroke-width="2.2"/>
+<rect x="2832" y="1253" width="34" height="14" rx="3" fill="#D8472B"/>
+<text x="2849" y="1263.5" font-size="9" font-weight="700" text-anchor="middle" fill="#FFFFFF">NEW</text>
+<text x="2759.0" y="1283.0" font-size="13" font-weight="700" text-anchor="middle" fill="#A32E17">MeshConcept</text>
+<text x="2759.0" y="1300.0" font-size="10" font-weight="600" text-anchor="middle" fill="#D8472B">113,585 mentions · 3,409 concepts</text>
+<rect x="2652" y="1374" width="214" height="48" rx="3" fill="#FFF2CC" stroke="#D8472B" stroke-width="2.4"/>
+<text x="2759.0" y="1395.0" font-size="13" font-weight="700" text-anchor="middle" fill="#111827">WikidataEntity</text>
+<text x="2759.0" y="1412.0" font-size="10" font-weight="600" text-anchor="middle" fill="#D8472B">14,267 mentions · 2,618 concepts</text>
+<rect x="2652" y="1486" width="214" height="48" rx="3" fill="#FBE3DC" stroke="#D8472B" stroke-width="2.2"/>
+<rect x="2832" y="1477" width="34" height="14" rx="3" fill="#D8472B"/>
+<text x="2849" y="1487.5" font-size="9" font-weight="700" text-anchor="middle" fill="#FFFFFF">NEW</text>
+<text x="2759.0" y="1507.0" font-size="13" font-weight="700" text-anchor="middle" fill="#A32E17">LoincConcept</text>
+<text x="2759.0" y="1524.0" font-size="10" font-weight="600" text-anchor="middle" fill="#D8472B">2,761 mentions · 445 concepts</text>
+<rect x="2652" y="1598" width="214" height="48" rx="3" fill="#FBE3DC" stroke="#D8472B" stroke-width="2.2"/>
+<rect x="2832" y="1589" width="34" height="14" rx="3" fill="#D8472B"/>
+<text x="2849" y="1599.5" font-size="9" font-weight="700" text-anchor="middle" fill="#FFFFFF">NEW</text>
+<text x="2759.0" y="1619.0" font-size="13" font-weight="700" text-anchor="middle" fill="#A32E17">RxNormConcept</text>
+<text x="2759.0" y="1636.0" font-size="10" font-weight="600" text-anchor="middle" fill="#D8472B">489 mentions · 164 concepts</text>
+<rect x="2420" y="1720" width="446" height="40" rx="4" fill="#F8FAFC" stroke="#64748B" stroke-width="1.2" stroke-dasharray="5 3"/>
+<text x="2643.0" y="1737.5" font-size="10.5" font-style="italic" text-anchor="middle" fill="#334155">each: conceptCode (Wikidata: wikidataId), rdfs:label</text>
+<text x="2643.0" y="1750.5" font-size="10.5" font-style="italic" text-anchor="middle" fill="#334155">UMLS: 201,071 mentions · 15,700 concepts</text>
+<polygon points="1855.0,1834 1932,1860.0 1855.0,1886 1778,1860.0" fill="#D8472B" stroke="#A32E17" stroke-width="2.0"/>
+<text x="1855.0" y="1864.0" font-size="11" font-weight="700" text-anchor="middle" fill="#FFFFFF">hasSemanticType</text>
+<rect x="1766" y="2026" width="178" height="48" rx="3" fill="#FBE3DC" stroke="#D8472B" stroke-width="2.2"/>
+<rect x="1910" y="2017" width="34" height="14" rx="3" fill="#D8472B"/>
+<text x="1927" y="2027.5" font-size="9" font-weight="700" text-anchor="middle" fill="#FFFFFF">NEW</text>
+<text x="1855.0" y="2054.5" font-size="13" font-weight="700" text-anchor="middle" fill="#A32E17">UMLSSemanticType</text>
+<ellipse cx="2083.0" cy="2034.0" rx="83.0" ry="13.0" fill="#FDF1ED" stroke="#D8472B" stroke-width="1.6"/>
+<text x="2083.0" y="2037.8" font-size="10.8" font-weight="600" text-anchor="middle" fill="#A32E17">semanticTypeId (TUI)</text>
+<ellipse cx="2083.0" cy="2066.0" rx="83.0" ry="13.0" fill="#F5F5F5" stroke="#6B7280" stroke-width="1.2"/>
+<text x="2083.0" y="2069.8" font-size="10.8" font-weight="400" text-anchor="middle" fill="#374151">rdfs:label (type name)</text>
+</svg>

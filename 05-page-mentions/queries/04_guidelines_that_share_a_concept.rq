@@ -1,0 +1,14 @@
+# The concepts connect the guideline documents: the UMLS concepts that occur in the most guideline documents, with
+# their semantic type. A concept with several semantic types has one row per type.
+PREFIX ds: <http://digistrucmed.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?cui ?conceptName ?typeName (COUNT(DISTINCT ?guideline) AS ?guidelines) (COUNT(DISTINCT ?mention) AS ?mentions) WHERE {
+  ?guideline ds:hasPage ?page .
+  ?page ds:hasPageMention ?mention .
+  ?mention ds:hasAcceptedUmlsConcept ?concept .
+  ?concept ds:umlsCui ?cui ; ds:umlsCanonicalName ?conceptName ; ds:hasSemanticType ?type .
+  ?type rdfs:label ?typeName .
+}
+GROUP BY ?cui ?conceptName ?typeName
+ORDER BY DESC(?guidelines) DESC(?mentions)
+LIMIT 20

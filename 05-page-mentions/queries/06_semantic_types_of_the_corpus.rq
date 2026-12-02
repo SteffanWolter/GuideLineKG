@@ -1,0 +1,14 @@
+# What the guidelines talk about: the UMLS semantic types with the most mentions, and how many different concepts
+# and guideline documents stand behind each.
+PREFIX ds: <http://digistrucmed.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?typeId ?typeName (COUNT(DISTINCT ?mention) AS ?mentions) (COUNT(DISTINCT ?concept) AS ?concepts) (COUNT(DISTINCT ?guideline) AS ?guidelines) WHERE {
+  ?guideline ds:hasPage ?page .
+  ?page ds:hasPageMention ?mention .
+  ?mention ds:hasAcceptedUmlsConcept ?concept .
+  ?concept ds:hasSemanticType ?type .
+  ?type ds:semanticTypeId ?typeId ; rdfs:label ?typeName .
+}
+GROUP BY ?typeId ?typeName
+ORDER BY DESC(?mentions)
+LIMIT 20

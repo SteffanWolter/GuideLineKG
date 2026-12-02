@@ -1,0 +1,2219 @@
+{
+ "loaded_statements": {
+  "step 3": 2604087,
+  "step 5": 2412951
+ },
+ "queries": {
+  "01_mention_to_text_unit_and_entity.rq": {
+   "variables": [
+    "mentionText",
+    "start",
+    "end",
+    "textUnit",
+    "textUnitText",
+    "entity",
+    "entityType"
+   ],
+   "rows": [
+    [
+     "medizinische Behandlung",
+     "2410",
+     "2433",
+     "ds:text-unit/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/tu_0015",
+     "Diese schwerwiegende Erkrankung erfordert eine sofortige medizinische Behandlung.",
+     "ds:entity-mention/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/e_0065",
+     "ds:entity-type/PROCEDURE_OR_INTERVENTION"
+    ]
+   ],
+   "seconds": 0.03
+  },
+  "02_concepts_of_a_mention.rq": {
+   "variables": [
+    "mentionText",
+    "class",
+    "code",
+    "conceptName"
+   ],
+   "rows": [
+    [
+     "medizinische Behandlung",
+     "ds:MeshConcept",
+     "D013812",
+     "Therapeutic"
+    ],
+    [
+     "medizinische Behandlung",
+     "ds:SnomedConcept",
+     "781087000",
+     "Medical care"
+    ],
+    [
+     "medizinische Behandlung",
+     "ds:UMLSConcept",
+     "C0237726",
+     "general medical treatment"
+    ]
+   ],
+   "seconds": 0.01
+  },
+  "03_umls_concepts_and_types_on_a_page.rq": {
+   "variables": [
+    "start",
+    "mentionText",
+    "cui",
+    "conceptName",
+    "typeId",
+    "typeName"
+   ],
+   "rows": [
+    [
+     "2",
+     "SGLT2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T116",
+     "Amino Acid, Peptide, or Protein"
+    ],
+    [
+     "2",
+     "SGLT2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T123",
+     "Biologically Active Substance"
+    ],
+    [
+     "9",
+     "Natrium-Glucose-Cotransporter 2",
+     "C4301634",
+     "Sodium-glucose co-transporter 2",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "57",
+     "Natrium-Glucose-Cotransporter 2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T116",
+     "Amino Acid, Peptide, or Protein"
+    ],
+    [
+     "57",
+     "Natrium-Glucose-Cotransporter 2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T123",
+     "Biologically Active Substance"
+    ],
+    [
+     "90",
+     "SGLT2",
+     "C3665047",
+     "Sodium-Glucose Transporter 2 Inhibitors [MoA]",
+     "T044",
+     "Molecular Function"
+    ],
+    [
+     "97",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "97",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "135",
+     "Medikamenten",
+     "C0013227",
+     "Pharmaceutical Preparations",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "169",
+     "Patienten",
+     "C0030705",
+     "Patients",
+     "T101",
+     "Patient or Disabled Group"
+    ],
+    [
+     "183",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "209",
+     "Diabetes",
+     "C0011849",
+     "Diabetes Mellitus",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "244",
+     "Stabilisierung",
+     "C1293130",
+     "Stabilization",
+     "T061",
+     "Therapeutic or Preventive Procedure"
+    ],
+    [
+     "263",
+     "Besserung",
+     "C0438108",
+     "Patient's condition improved",
+     "T033",
+     "Finding"
+    ],
+    [
+     "277",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "302",
+     "SGLT2",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "302",
+     "SGLT2",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "308",
+     "Hemmer",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "308",
+     "Hemmer",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "315",
+     "verringern",
+     "C0392756",
+     "Reduced",
+     "T033",
+     "Finding"
+    ],
+    [
+     "330",
+     "Risiko",
+     "C0035647",
+     "Risk",
+     "T078",
+     "Idea or Concept"
+    ],
+    [
+     "341",
+     "Herztod",
+     "C0376297",
+     "Cardiac Death",
+     "T046",
+     "Pathologic Function"
+    ],
+    [
+     "368",
+     "Ereignisse",
+     "C0441471",
+     "Event",
+     "T051",
+     "Event"
+    ],
+    [
+     "397",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "414",
+     "Patienten",
+     "C0030705",
+     "Patients",
+     "T101",
+     "Patient or Disabled Group"
+    ],
+    [
+     "436",
+     "Diabetes",
+     "C0011849",
+     "Diabetes Mellitus",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "509",
+     "Patienten",
+     "C0030705",
+     "Patients",
+     "T101",
+     "Patient or Disabled Group"
+    ],
+    [
+     "523",
+     "Diabetes mellitus",
+     "C0011849",
+     "Diabetes Mellitus",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "541",
+     "blockieren",
+     "C0332206",
+     "Blocking",
+     "T169",
+     "Functional Concept"
+    ],
+    [
+     "552",
+     "SGLT2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T116",
+     "Amino Acid, Peptide, or Protein"
+    ],
+    [
+     "552",
+     "SGLT2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T123",
+     "Biologically Active Substance"
+    ],
+    [
+     "558",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "558",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "574",
+     "Resorption",
+     "C0232816",
+     "Tubular reabsorption",
+     "T042",
+     "Organ or Tissue Function"
+    ],
+    [
+     "589",
+     "Blutzuckers",
+     "C0005802",
+     "Blood Glucose",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "608",
+     "Niere",
+     "C0022646",
+     "Kidney",
+     "T023",
+     "Body Part, Organ, or Organ Component"
+    ],
+    [
+     "634",
+     "sinkender",
+     "C0442797",
+     "Decreasing",
+     "T033",
+     "Finding"
+    ],
+    [
+     "644",
+     "Glukosespiegel",
+     "C0428554",
+     "Finding of blood glucose level",
+     "T034",
+     "Laboratory or Test Result"
+    ],
+    [
+     "677",
+     "Wasserlassen",
+     "C0042034",
+     "Urination",
+     "T040",
+     "Organism Function"
+    ],
+    [
+     "696",
+     "leichte",
+     "C2945599",
+     "Mild",
+     "T080",
+     "Qualitative Concept"
+    ],
+    [
+     "704",
+     "Blutdrucksenkung",
+     "C0232107",
+     "Decreased blood pressure",
+     "T184",
+     "Sign or Symptom"
+    ],
+    [
+     "737",
+     "Gewichtsverlust",
+     "C1262477",
+     "Weight Loss",
+     "T033",
+     "Finding"
+    ],
+    [
+     "772",
+     "Patienten",
+     "C0030705",
+     "Patients",
+     "T101",
+     "Patient or Disabled Group"
+    ],
+    [
+     "786",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "812",
+     "Wirkungen",
+     "C1280500",
+     "Effect",
+     "T080",
+     "Qualitative Concept"
+    ],
+    [
+     "826",
+     "SGLT2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T116",
+     "Amino Acid, Peptide, or Protein"
+    ],
+    [
+     "826",
+     "SGLT2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T123",
+     "Biologically Active Substance"
+    ],
+    [
+     "832",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "832",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "854",
+     "komplex",
+     "C0439855",
+     "Complex",
+     "T080",
+     "Qualitative Concept"
+    ],
+    [
+     "881",
+     "Verbesserung",
+     "C2986411",
+     "Improvement",
+     "T077",
+     "Conceptual Entity"
+    ],
+    [
+     "898",
+     "Herz",
+     "C0018787",
+     "Heart",
+     "T023",
+     "Body Part, Organ, or Organ Component"
+    ],
+    [
+     "908",
+     "Muskelstoffwechsels",
+     "C0596984",
+     "muscle metabolism",
+     "T042",
+     "Organ or Tissue Function"
+    ],
+    [
+     "936",
+     "Nierenfunktion",
+     "C0232804",
+     "Renal function",
+     "T042",
+     "Organ or Tissue Function"
+    ],
+    [
+     "969",
+     "diuretische Wirkung",
+     "C0948429",
+     "Diuretic Effect",
+     "T033",
+     "Finding"
+    ],
+    [
+     "1004",
+     "Symptome",
+     "C1457887",
+     "Symptoms",
+     "T184",
+     "Sign or Symptom"
+    ],
+    [
+     "1035",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "1052",
+     "reduzieren",
+     "C0392756",
+     "Reduced",
+     "T033",
+     "Finding"
+    ],
+    [
+     "1105",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "1105",
+     "SGLT2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T116",
+     "Amino Acid, Peptide, or Protein"
+    ],
+    [
+     "1105",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "1105",
+     "SGLT2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T123",
+     "Biologically Active Substance"
+    ],
+    [
+     "1111",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "1111",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "1134",
+     "Patienten",
+     "C0030705",
+     "Patients",
+     "T101",
+     "Patient or Disabled Group"
+    ],
+    [
+     "1148",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "1176",
+     "Krankenhausaufenthalten",
+     "C0019993",
+     "Hospitalization",
+     "T058",
+     "Health Care Activity"
+    ],
+    [
+     "1216",
+     "Lebensdauer",
+     "C0023980",
+     "Longevity",
+     "T079",
+     "Temporal Concept"
+    ],
+    [
+     "1240",
+     "Nierenprobleme",
+     "C0812426",
+     "Kidney problem",
+     "T184",
+     "Sign or Symptom"
+    ],
+    [
+     "1304",
+     "Lebensqualität",
+     "C0034380",
+     "Quality of life",
+     "T078",
+     "Idea or Concept"
+    ],
+    [
+     "1320",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "1320",
+     "SGLT2",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "1320",
+     "SGLT2",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "1320",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "1326",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "1326",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "1338",
+     "senken",
+     "C0547047",
+     "Decrease",
+     "T081",
+     "Quantitative Concept"
+    ],
+    [
+     "1349",
+     "Blutzuckerspiegel",
+     "C0428554",
+     "Finding of blood glucose level",
+     "T034",
+     "Laboratory or Test Result"
+    ],
+    [
+     "1371",
+     "Patienten",
+     "C0030705",
+     "Patients",
+     "T101",
+     "Patient or Disabled Group"
+    ],
+    [
+     "1385",
+     "Diabetes mellitus",
+     "C0011849",
+     "Diabetes Mellitus",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "1421",
+     "Patienten",
+     "C0030705",
+     "Patients",
+     "T101",
+     "Patient or Disabled Group"
+    ],
+    [
+     "1436",
+     "Typ-II-Diabetes mellitus",
+     "C0011860",
+     "Diabetes Mellitus, Non-Insulin-Dependent",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "1467",
+     "Nebenwirkungen",
+     "C0879626",
+     "Adverse effects",
+     "T046",
+     "Pathologic Function"
+    ],
+    [
+     "1485",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "1485",
+     "SGLT2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T116",
+     "Amino Acid, Peptide, or Protein"
+    ],
+    [
+     "1485",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "1485",
+     "SGLT2",
+     "C1565154",
+     "Sodium-Glucose Transporter 2",
+     "T123",
+     "Biologically Active Substance"
+    ],
+    [
+     "1491",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "1491",
+     "Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "1514",
+     "Patienten",
+     "C0030705",
+     "Patients",
+     "T101",
+     "Patient or Disabled Group"
+    ],
+    [
+     "1528",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "1579",
+     "Nebenwirkungen",
+     "C0879626",
+     "Adverse effects",
+     "T046",
+     "Pathologic Function"
+    ],
+    [
+     "1615",
+     "Einnahme",
+     "C1290952",
+     "Taking medication",
+     "T056",
+     "Daily or Recreational Activity"
+    ],
+    [
+     "1628",
+     "Placebos",
+     "C0032042",
+     "Placebos",
+     "T061",
+     "Therapeutic or Preventive Procedure"
+    ],
+    [
+     "1642",
+     "Patienten",
+     "C0030705",
+     "Patients",
+     "T101",
+     "Patient or Disabled Group"
+    ],
+    [
+     "1656",
+     "Typ-II-Diabetes mellitus",
+     "C0011860",
+     "Diabetes Mellitus, Non-Insulin-Dependent",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "1701",
+     "Nebenwirkungen",
+     "C0879626",
+     "Adverse effects",
+     "T046",
+     "Pathologic Function"
+    ],
+    [
+     "1716",
+     "Pilzinfektionen",
+     "C0026946",
+     "Mycoses",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "1735",
+     "Urogenitaltrakt",
+     "C0042066",
+     "Genitourinary system",
+     "T022",
+     "Body System"
+    ],
+    [
+     "1756",
+     "organen",
+     "C0178784",
+     "Organ",
+     "T023",
+     "Body Part, Organ, or Organ Component"
+    ],
+    [
+     "1786",
+     "therapierbar",
+     "C0087111",
+     "Therapeutic procedure",
+     "T061",
+     "Therapeutic or Preventive Procedure"
+    ],
+    [
+     "1815",
+     "mehrtägige",
+     "C4266442",
+     "multiple days",
+     "T079",
+     "Temporal Concept"
+    ],
+    [
+     "1826",
+     "lokale",
+     "C0205276",
+     "Local",
+     "T082",
+     "Spatial Concept"
+    ],
+    [
+     "1834",
+     "Creme",
+     "C0991551",
+     "Topical Cream",
+     "T122",
+     "Biomedical or Dental Material"
+    ],
+    [
+     "1841",
+     "Behandlung",
+     "C0087111",
+     "Therapeutic procedure",
+     "T061",
+     "Therapeutic or Preventive Procedure"
+    ],
+    [
+     "1863",
+     "Nebenwirkungen",
+     "C0879626",
+     "Adverse effects",
+     "T046",
+     "Pathologic Function"
+    ],
+    [
+     "1883",
+     "Schwindel",
+     "C0012833",
+     "Dizziness",
+     "T184",
+     "Sign or Symptom"
+    ],
+    [
+     "1897",
+     "sinkendem Blutdruck",
+     "C0232107",
+     "Decreased blood pressure",
+     "T184",
+     "Sign or Symptom"
+    ],
+    [
+     "1926",
+     "Verschlechterung",
+     "C0332271",
+     "Worsening",
+     "T080",
+     "Qualitative Concept"
+    ],
+    [
+     "1947",
+     "Nierenfunktion",
+     "C0232804",
+     "Renal function",
+     "T042",
+     "Organ or Tissue Function"
+    ],
+    [
+     "2004",
+     "oraler",
+     "C1527415",
+     "Oral Route of Administration",
+     "T169",
+     "Functional Concept"
+    ],
+    [
+     "2031",
+     "Medikamente",
+     "C0013227",
+     "Pharmaceutical Preparations",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2048",
+     "Diuretika",
+     "C0012798",
+     "Diuretics",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2113",
+     "Diabetiker",
+     "C0241863",
+     "Diabetic",
+     "T033",
+     "Finding"
+    ],
+    [
+     "2129",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2129",
+     "SGLT2",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2129",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2129",
+     "SGLT2",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2147",
+     "einnehmen",
+     "C1290952",
+     "Taking medication",
+     "T056",
+     "Daily or Recreational Activity"
+    ],
+    [
+     "2179",
+     "Erkrankungen",
+     "C0012634",
+     "Disease",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "2193",
+     "Dehydrierung",
+     "C0011175",
+     "Dehydration",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "2224",
+     "Insulin",
+     "C0021641",
+     "Insulin",
+     "T116",
+     "Amino Acid, Peptide, or Protein"
+    ],
+    [
+     "2224",
+     "Insulin",
+     "C0021641",
+     "Insulin",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2224",
+     "Insulin",
+     "C0021641",
+     "Insulin",
+     "T125",
+     "Hormone"
+    ],
+    [
+     "2232",
+     "absetzen",
+     "C0850893",
+     "stop medication",
+     "T061",
+     "Therapeutic or Preventive Procedure"
+    ],
+    [
+     "2273",
+     "diabetische Ketoazidose",
+     "C0011880",
+     "Diabetic Ketoacidosis",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "2285",
+     "Ketoazidose",
+     "C0011880",
+     "Diabetic Ketoacidosis",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "2327",
+     "Glukosewerten",
+     "C0428548",
+     "Glucose level - finding",
+     "T034",
+     "Laboratory or Test Result"
+    ],
+    [
+     "2374",
+     "Erkrankung",
+     "C0012634",
+     "Disease",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "2410",
+     "medizinische Behandlung",
+     "C0237726",
+     "general medical treatment",
+     "T058",
+     "Health Care Activity"
+    ],
+    [
+     "2457",
+     "Einnahme",
+     "C1290952",
+     "Taking medication",
+     "T056",
+     "Daily or Recreational Activity"
+    ],
+    [
+     "2470",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2470",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2542",
+     "Dosis",
+     "C0178602",
+     "Dosage",
+     "T081",
+     "Quantitative Concept"
+    ],
+    [
+     "2562",
+     "beendet",
+     "C0457454",
+     "Discontinuation",
+     "T169",
+     "Functional Concept"
+    ],
+    [
+     "2600",
+     "Anfangsdosis",
+     "C0178602",
+     "Dosage",
+     "T081",
+     "Quantitative Concept"
+    ],
+    [
+     "2622",
+     "Höchstdosis",
+     "C5447155",
+     "Maximum Dose Amount",
+     "T081",
+     "Quantitative Concept"
+    ],
+    [
+     "2666",
+     "Canagliflozin",
+     "C2974540",
+     "canagliflozin",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2666",
+     "Canagliflozin",
+     "C2974540",
+     "canagliflozin",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2683",
+     "Invokana",
+     "C3556179",
+     "Invokana",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2683",
+     "Invokana",
+     "C3556179",
+     "Invokana",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2699",
+     "Dapagliflozin",
+     "C2353951",
+     "dapagliflozin",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2699",
+     "Dapagliflozin",
+     "C2353951",
+     "dapagliflozin",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2716",
+     "Forxiga®",
+     "C2353951",
+     "dapagliflozin",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2716",
+     "Forxiga",
+     "C5433403",
+     "Forxiga",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2716",
+     "Forxiga®",
+     "C2353951",
+     "dapagliflozin",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2716",
+     "Forxiga",
+     "C5433403",
+     "Forxiga",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2731",
+     "Empagliflozin",
+     "C3490348",
+     "empagliflozin",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2731",
+     "Empagliflozin",
+     "C3490348",
+     "empagliflozin",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2748",
+     "Jardiance",
+     "C3848669",
+     "Jardiance",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2748",
+     "Jardiance®",
+     "C3848669",
+     "Jardiance",
+     "T109",
+     "Organic Chemical"
+    ],
+    [
+     "2748",
+     "Jardiance®",
+     "C3848669",
+     "Jardiance",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2748",
+     "Jardiance",
+     "C3848669",
+     "Jardiance",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "2796",
+     "Leitlinien",
+     "C0162791",
+     "Guidelines",
+     "T170",
+     "Intellectual Product"
+    ],
+    [
+     "2811",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "2848",
+     "Patienteninformationen",
+     "C1955348",
+     "Patient Information",
+     "T170",
+     "Intellectual Product"
+    ],
+    [
+     "2881",
+     "Patientenleitfaden",
+     "C4266536",
+     "Patient education material",
+     "T170",
+     "Intellectual Product"
+    ],
+    [
+     "2904",
+     "Europäischen Gesellschaft für Kardiologie",
+     "C0037455",
+     "Professional Societies",
+     "T092",
+     "Organization"
+    ],
+    [
+     "2947",
+     "European Society of Cardiology",
+     "C0037459",
+     "Societies, Medical",
+     "T094",
+     "Professional Society"
+    ],
+    [
+     "3057",
+     "Diagnose",
+     "C0011900",
+     "Diagnosis",
+     "T060",
+     "Diagnostic Procedure"
+    ],
+    [
+     "3070",
+     "Behandlung",
+     "C0087111",
+     "Therapeutic procedure",
+     "T061",
+     "Therapeutic or Preventive Procedure"
+    ],
+    [
+     "3085",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "3112",
+     "Patienten",
+     "C0030705",
+     "Patients",
+     "T101",
+     "Patient or Disabled Group"
+    ],
+    [
+     "3222",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "3242",
+     "Arzneimittel",
+     "C0013227",
+     "Pharmaceutical Preparations",
+     "T121",
+     "Pharmacologic Substance"
+    ],
+    [
+     "3259",
+     "Behandlung",
+     "C0087111",
+     "Therapeutic procedure",
+     "T061",
+     "Therapeutic or Preventive Procedure"
+    ],
+    [
+     "3274",
+     "Herzinsuffizienz",
+     "C0018801",
+     "Heart failure",
+     "T047",
+     "Disease or Syndrome"
+    ],
+    [
+     "3314",
+     "Medizinprodukte",
+     "C0025080",
+     "Medical Devices",
+     "T074",
+     "Medical Device"
+    ],
+    [
+     "3331",
+     "Geräte",
+     "C0025080",
+     "Medical Devices",
+     "T074",
+     "Medical Device"
+    ],
+    [
+     "3352",
+     "Rehabilitation",
+     "C0034991",
+     "Rehabilitation therapy",
+     "T061",
+     "Therapeutic or Preventive Procedure"
+    ],
+    [
+     "3370",
+     "Management",
+     "C0376636",
+     "Disease Management",
+     "T058",
+     "Health Care Activity"
+    ],
+    [
+     "3391",
+     "multidisziplinäres Team",
+     "C0086390",
+     "Medical Care Team",
+     "T058",
+     "Health Care Activity"
+    ],
+    [
+     "3428",
+     "Selbstfürsorge",
+     "C0036592",
+     "Self-care interventions",
+     "T056",
+     "Daily or Recreational Activity"
+    ],
+    [
+     "3463",
+     "Erkrankung",
+     "C0012634",
+     "Disease",
+     "T047",
+     "Disease or Syndrome"
+    ]
+   ],
+   "seconds": 0.0
+  },
+  "04_guidelines_that_share_a_concept.rq": {
+   "variables": [
+    "cui",
+    "conceptName",
+    "typeName",
+    "guidelines",
+    "mentions"
+   ],
+   "rows": [
+    [
+     "C0030705",
+     "Patients",
+     "Patient or Disabled Group",
+     "155",
+     "6276"
+    ],
+    [
+     "C0018801",
+     "Heart failure",
+     "Disease or Syndrome",
+     "153",
+     "4980"
+    ],
+    [
+     "C0087111",
+     "Therapeutic procedure",
+     "Therapeutic or Preventive Procedure",
+     "147",
+     "2204"
+    ],
+    [
+     "C0031831",
+     "Physicians",
+     "Professional or Occupational Group",
+     "146",
+     "3283"
+    ],
+    [
+     "C0018787",
+     "Heart",
+     "Body Part, Organ, or Organ Component",
+     "139",
+     "1259"
+    ],
+    [
+     "C0027361",
+     "Persons",
+     "Population Group",
+     "135",
+     "4956"
+    ],
+    [
+     "C0025080",
+     "Medical Devices",
+     "Medical Device",
+     "121",
+     "893"
+    ],
+    [
+     "C0013227",
+     "Pharmaceutical Preparations",
+     "Pharmacologic Substance",
+     "114",
+     "1050"
+    ],
+    [
+     "C0012634",
+     "Disease",
+     "Disease or Syndrome",
+     "113",
+     "533"
+    ],
+    [
+     "C1457887",
+     "Symptoms",
+     "Sign or Symptom",
+     "104",
+     "874"
+    ],
+    [
+     "C0037459",
+     "Societies, Medical",
+     "Professional Society",
+     "103",
+     "847"
+    ],
+    [
+     "C0162791",
+     "Guidelines",
+     "Intellectual Product",
+     "103",
+     "651"
+    ],
+    [
+     "C0011900",
+     "Diagnosis",
+     "Diagnostic Procedure",
+     "101",
+     "578"
+    ],
+    [
+     "C0035647",
+     "Risk",
+     "Idea or Concept",
+     "99",
+     "1132"
+    ],
+    [
+     "C0034866",
+     "Recommendation",
+     "Idea or Concept",
+     "92",
+     "1673"
+    ],
+    [
+     "C0018724",
+     "Health Personnel",
+     "Professional or Occupational Group",
+     "92",
+     "813"
+    ],
+    [
+     "C0442805",
+     "Increase",
+     "Functional Concept",
+     "90",
+     "488"
+    ],
+    [
+     "C0439228",
+     "day",
+     "Temporal Concept",
+     "90",
+     "386"
+    ],
+    [
+     "C0086418",
+     "Homo sapiens",
+     "Human",
+     "89",
+     "3534"
+    ],
+    [
+     "C0392756",
+     "Reduced",
+     "Finding",
+     "89",
+     "801"
+    ]
+   ],
+   "seconds": 1.96
+  },
+  "05_assertions_with_umls_concepts.rq": {
+   "variables": [
+    "assertion",
+    "role",
+    "entityText",
+    "cui",
+    "conceptName",
+    "typeName"
+   ],
+   "rows": [
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0004",
+     "ds:hasParameterEntity",
+     "Niere",
+     "C0022646",
+     "Kidney",
+     "Body Part, Organ, or Organ Component"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0006",
+     "ds:hasParameterEntity",
+     "komplex",
+     "C0439855",
+     "Complex",
+     "Qualitative Concept"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0008",
+     "ds:hasConditionEntity",
+     "Nierenprobleme",
+     "C0812426",
+     "Kidney problem",
+     "Sign or Symptom"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0008",
+     "ds:hasTargetEntity",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0008",
+     "ds:hasTargetEntity",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Organic Chemical"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0009",
+     "ds:hasParameterEntity",
+     "Blutzuckerspiegel",
+     "C0428554",
+     "Finding of blood glucose level",
+     "Laboratory or Test Result"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0009",
+     "ds:hasTargetEntity",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0009",
+     "ds:hasTargetEntity",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Organic Chemical"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0010",
+     "ds:hasTargetEntity",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0010",
+     "ds:hasTargetEntity",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Organic Chemical"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0011",
+     "ds:hasConditionEntity",
+     "Pilzinfektionen",
+     "C0026946",
+     "Mycoses",
+     "Disease or Syndrome"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0012",
+     "ds:hasConditionEntity",
+     "sinkendem Blutdruck",
+     "C0232107",
+     "Decreased blood pressure",
+     "Sign or Symptom"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0013",
+     "ds:hasTargetEntity",
+     "Diuretika",
+     "C0012798",
+     "Diuretics",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0014",
+     "ds:hasTargetEntity",
+     "Diuretika",
+     "C0012798",
+     "Diuretics",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0015",
+     "ds:hasConditionEntity",
+     "Dehydrierung",
+     "C0011175",
+     "Dehydration",
+     "Disease or Syndrome"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0015",
+     "ds:hasParameterEntity",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0015",
+     "ds:hasParameterEntity",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Organic Chemical"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0016",
+     "ds:hasTargetEntity",
+     "medizinische Behandlung",
+     "C0237726",
+     "general medical treatment",
+     "Health Care Activity"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0017",
+     "ds:hasParameterEntity",
+     "beendet",
+     "C0457454",
+     "Discontinuation",
+     "Functional Concept"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0017",
+     "ds:hasTargetEntity",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0017",
+     "ds:hasTargetEntity",
+     "SGLT2-Inhibitoren",
+     "C3273807",
+     "Sodium-Glucose Transporter 2 Inhibitors",
+     "Organic Chemical"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0018",
+     "ds:hasParameterEntity",
+     "Höchstdosis",
+     "C5447155",
+     "Maximum Dose Amount",
+     "Quantitative Concept"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0018",
+     "ds:hasParameterEntity",
+     "Anfangsdosis",
+     "C0178602",
+     "Dosage",
+     "Quantitative Concept"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0019",
+     "ds:hasTargetEntity",
+     "Canagliflozin",
+     "C2974540",
+     "canagliflozin",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0019",
+     "ds:hasTargetEntity",
+     "Canagliflozin",
+     "C2974540",
+     "canagliflozin",
+     "Organic Chemical"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0021",
+     "ds:hasTargetEntity",
+     "Dapagliflozin",
+     "C2353951",
+     "dapagliflozin",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0021",
+     "ds:hasTargetEntity",
+     "Dapagliflozin",
+     "C2353951",
+     "dapagliflozin",
+     "Organic Chemical"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0022",
+     "ds:hasTargetEntity",
+     "Forxiga®",
+     "C2353951",
+     "dapagliflozin",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0022",
+     "ds:hasTargetEntity",
+     "Forxiga®",
+     "C2353951",
+     "dapagliflozin",
+     "Organic Chemical"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0023",
+     "ds:hasTargetEntity",
+     "Empagliflozin",
+     "C3490348",
+     "empagliflozin",
+     "Pharmacologic Substance"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0023",
+     "ds:hasTargetEntity",
+     "Empagliflozin",
+     "C3490348",
+     "empagliflozin",
+     "Organic Chemical"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0024",
+     "ds:hasTargetEntity",
+     "Jardiance®",
+     "C3848669",
+     "Jardiance",
+     "Organic Chemical"
+    ],
+    [
+     "ds:normative-assertion/su_001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05_p0001/na_0024",
+     "ds:hasTargetEntity",
+     "Jardiance®",
+     "C3848669",
+     "Jardiance",
+     "Pharmacologic Substance"
+    ]
+   ],
+   "seconds": 0.01
+  },
+  "06_semantic_types_of_the_corpus.rq": {
+   "variables": [
+    "typeId",
+    "typeName",
+    "mentions",
+    "concepts",
+    "guidelines"
+   ],
+   "rows": [
+    [
+     "T047",
+     "Disease or Syndrome",
+     "21302",
+     "960",
+     "190"
+    ],
+    [
+     "T033",
+     "Finding",
+     "13116",
+     "1879",
+     "192"
+    ],
+    [
+     "T061",
+     "Therapeutic or Preventive Procedure",
+     "11628",
+     "962",
+     "186"
+    ],
+    [
+     "T080",
+     "Qualitative Concept",
+     "9365",
+     "678",
+     "182"
+    ],
+    [
+     "T121",
+     "Pharmacologic Substance",
+     "9328",
+     "901",
+     "152"
+    ],
+    [
+     "T170",
+     "Intellectual Product",
+     "8629",
+     "717",
+     "193"
+    ],
+    [
+     "T098",
+     "Population Group",
+     "8108",
+     "172",
+     "175"
+    ],
+    [
+     "T097",
+     "Professional or Occupational Group",
+     "7636",
+     "253",
+     "178"
+    ],
+    [
+     "T058",
+     "Health Care Activity",
+     "7208",
+     "599",
+     "182"
+    ],
+    [
+     "T169",
+     "Functional Concept",
+     "6752",
+     "475",
+     "185"
+    ],
+    [
+     "T101",
+     "Patient or Disabled Group",
+     "6551",
+     "26",
+     "156"
+    ],
+    [
+     "T081",
+     "Quantitative Concept",
+     "6314",
+     "542",
+     "146"
+    ],
+    [
+     "T078",
+     "Idea or Concept",
+     "6165",
+     "284",
+     "167"
+    ],
+    [
+     "T074",
+     "Medical Device",
+     "5931",
+     "361",
+     "165"
+    ],
+    [
+     "T079",
+     "Temporal Concept",
+     "5553",
+     "343",
+     "171"
+    ],
+    [
+     "T046",
+     "Pathologic Function",
+     "4163",
+     "301",
+     "149"
+    ],
+    [
+     "T073",
+     "Manufactured Object",
+     "4132",
+     "437",
+     "166"
+    ],
+    [
+     "T109",
+     "Organic Chemical",
+     "3999",
+     "618",
+     "106"
+    ],
+    [
+     "T016",
+     "Human",
+     "3869",
+     "3",
+     "131"
+    ],
+    [
+     "T062",
+     "Research Activity",
+     "3740",
+     "209",
+     "105"
+    ]
+   ],
+   "seconds": 1.48
+  },
+  "07_guideline_page_text.rq": {
+   "variables": [
+    "title",
+    "year",
+    "issuingBody",
+    "pageNumber",
+    "mentionText",
+    "fromPageText"
+   ],
+   "rows": [
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "SGLT2",
+     "SGLT2"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Natrium-Glucose-Cotransporter 2",
+     "Natrium-Glucose-Cotransporter 2"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Natrium-Glucose-Cotransporter 2",
+     "Natrium-Glucose-Cotransporter 2"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "SGLT2",
+     "SGLT2"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Inhibitoren",
+     "Inhibitoren"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Medikamenten",
+     "Medikamenten"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Patienten",
+     "Patienten"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Herzinsuffizienz",
+     "Herzinsuffizienz"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Diabetes",
+     "Diabetes"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Stabilisierung",
+     "Stabilisierung"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Besserung",
+     "Besserung"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Herzinsuffizienz",
+     "Herzinsuffizienz"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "SGLT2",
+     "SGLT2"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "Hemmer",
+     "Hemmer"
+    ],
+    [
+     "SGLT2 (Natrium-Glucose-Cotransporter 2)-Inhibitoren",
+     "",
+     "ESC",
+     "1",
+     "verringern",
+     "verringern"
+    ]
+   ],
+   "seconds": 0.0
+  },
+  "08_mentions_and_concepts_per_terminology.rq": {
+   "variables": [
+    "class",
+    "mentions",
+    "concepts"
+   ],
+   "rows": [
+    [
+     "ds:UMLSConcept",
+     "201071",
+     "15700"
+    ],
+    [
+     "ds:SnomedConcept",
+     "166692",
+     "11218"
+    ],
+    [
+     "ds:MeshConcept",
+     "113585",
+     "3409"
+    ],
+    [
+     "ds:WikidataEntity",
+     "14267",
+     "2618"
+    ],
+    [
+     "ds:LoincConcept",
+     "2761",
+     "445"
+    ],
+    [
+     "ds:RxNormConcept",
+     "489",
+     "164"
+    ]
+   ],
+   "seconds": 1.95
+  }
+ }
+}

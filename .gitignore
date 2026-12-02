@@ -10,7 +10,7 @@
 *.sqlite-wal
 *.sqlite-shm
 
-# Large generated archives & multi-GB RDF outputs (published via GitHub Releases)
+# Large generated archives and RDF outputs (delivered as an archive, not stored in the repository)
 *.zip
 *.tgz
 *.tar.gz

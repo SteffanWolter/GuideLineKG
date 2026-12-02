@@ -1,0 +1,2477 @@
+{
+ "runs": 205,
+ "documents": 204,
+ "statements": 2421690,
+ "bytes": 517710578,
+ "alignment_statements": 93335,
+ "seconds": 146,
+ "literals": {
+  "literal statements of RDFizer": 1094418,
+  "equal to the cell": 1089445,
+  "differing from the cell, replaced": 4973,
+  "written from the cell": 5222,
+  "cells RDFizer left without a statement": 249
+ },
+ "per_run": [
+  {
+   "name": "001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05",
+   "seconds": 8.8,
+   "bytes": 240584,
+   "literals": {
+    "literal statements of RDFizer": 477,
+    "equal to the cell": 475,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "0074e29f31a1f0feb082e0064bee46f60bf6b5ae3f8703d1231341374ed97e52",
+   "seconds": 10.2,
+   "bytes": 7822210,
+   "literals": {
+    "literal statements of RDFizer": 15573,
+    "equal to the cell": 15530,
+    "differing from the cell, replaced": 43,
+    "written from the cell": 43,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "008a1b18ad64ee064efca029defcda58abae0b7192fba4a6baf65b296baf6fd6",
+   "seconds": 8.7,
+   "bytes": 100921,
+   "literals": {
+    "literal statements of RDFizer": 204,
+    "equal to the cell": 203,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "01097b946c126c9b25b68533078b70506c8f3b5ef09d987a529c14aa554fb11e",
+   "seconds": 9.6,
+   "bytes": 3383422,
+   "literals": {
+    "literal statements of RDFizer": 7014,
+    "equal to the cell": 6991,
+    "differing from the cell, replaced": 23,
+    "written from the cell": 23,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "01be9f02a42e0a2a1a2fe2fffa393636969f96b77010ef89325ae8a273e547a3",
+   "seconds": 9.8,
+   "bytes": 4051727,
+   "literals": {
+    "literal statements of RDFizer": 8044,
+    "equal to the cell": 7988,
+    "differing from the cell, replaced": 56,
+    "written from the cell": 56,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "03f999f43342b523ef8ea8334b7569ba6a8408421e54b30f8f8a2513456bec53",
+   "seconds": 9.7,
+   "bytes": 3554265,
+   "literals": {
+    "literal statements of RDFizer": 7311,
+    "equal to the cell": 7273,
+    "differing from the cell, replaced": 38,
+    "written from the cell": 38,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "09ac95762f6d1123e025abc480455ce3be54b1a04b2b6ffd7375f9b73d0a4eee",
+   "seconds": 10.1,
+   "bytes": 6669211,
+   "literals": {
+    "literal statements of RDFizer": 13696,
+    "equal to the cell": 13605,
+    "differing from the cell, replaced": 91,
+    "written from the cell": 95,
+    "cells RDFizer left without a statement": 4
+   }
+  },
+  {
+   "name": "0a0f1df65c060068077be27b88499e4049337676a36ed6a32d5377a5654f0274",
+   "seconds": 8.6,
+   "bytes": 75080,
+   "literals": {
+    "literal statements of RDFizer": 146,
+    "equal to the cell": 145,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "0a5b07262fb6deaea1305147b46e84b8a0e692c3bf4e3b142d88ada7ab765548",
+   "seconds": 9.9,
+   "bytes": 4825084,
+   "literals": {
+    "literal statements of RDFizer": 9770,
+    "equal to the cell": 9710,
+    "differing from the cell, replaced": 60,
+    "written from the cell": 60,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "0cff6a3591fbc588da47379a7de2a6361e195b3194755a16c0a48b79fa54049c",
+   "seconds": 8.7,
+   "bytes": 109920,
+   "literals": {
+    "literal statements of RDFizer": 214,
+    "equal to the cell": 213,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "0e47d4593e0d31dfe6c2d9dee3d0ff1f232868a7044768fba3bb6ba68f8bbe21",
+   "seconds": 8.7,
+   "bytes": 161208,
+   "literals": {
+    "literal statements of RDFizer": 334,
+    "equal to the cell": 332,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "0e502fc7fc452f06c4487fc31f149acca6cbdeb4ed7c5fd09d5ed23d3917bc21",
+   "seconds": 9.2,
+   "bytes": 2080430,
+   "literals": {
+    "literal statements of RDFizer": 4112,
+    "equal to the cell": 4094,
+    "differing from the cell, replaced": 18,
+    "written from the cell": 18,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "101623b3c97d37cfaa1ee5f4467291ac3f66fd605e1f265a97a9715b780246cd",
+   "seconds": 5.2,
+   "bytes": 187228,
+   "literals": {
+    "literal statements of RDFizer": 385,
+    "equal to the cell": 381,
+    "differing from the cell, replaced": 4,
+    "written from the cell": 4,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "11d7190874698aed7538cf1f99164999747bb0ecdcb2204466c8984a4b354052",
+   "seconds": 5.3,
+   "bytes": 242757,
+   "literals": {
+    "literal statements of RDFizer": 496,
+    "equal to the cell": 493,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "13ae52d89c7ed3fb3beaddf95969d44f098df26edebabc3d32a51a850831be5c",
+   "seconds": 5.3,
+   "bytes": 397180,
+   "literals": {
+    "literal statements of RDFizer": 801,
+    "equal to the cell": 796,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "14674ef2d4b3549e6e37c8d0c252638c908c429685fd1e0b21eee935b6731acf",
+   "seconds": 5.4,
+   "bytes": 1508315,
+   "literals": {
+    "literal statements of RDFizer": 3130,
+    "equal to the cell": 3120,
+    "differing from the cell, replaced": 10,
+    "written from the cell": 10,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1660f0cf060aadc2df42df40fa6b8f5ec46afd68baa4d3c015f44793cac177c9",
+   "seconds": 5.2,
+   "bytes": 76494,
+   "literals": {
+    "literal statements of RDFizer": 153,
+    "equal to the cell": 152,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1818e717d963d75d8d594b782bac7ce00c8827ed62d7f47c6d075bfc71827fd2",
+   "seconds": 5.5,
+   "bytes": 1086690,
+   "literals": {
+    "literal statements of RDFizer": 2288,
+    "equal to the cell": 2279,
+    "differing from the cell, replaced": 9,
+    "written from the cell": 9,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1912ecafe555a60c7ba2b289b64ef3b4deab997d51a4456d8df6d9a4114ec0fa",
+   "seconds": 5.5,
+   "bytes": 113794,
+   "literals": {
+    "literal statements of RDFizer": 241,
+    "equal to the cell": 240,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "19f0a32da31f86ae25f1fd927d1083505695616dd7db90421ce1d994d05c3f5e",
+   "seconds": 5.6,
+   "bytes": 94634,
+   "literals": {
+    "literal statements of RDFizer": 202,
+    "equal to the cell": 200,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1ad1222f1b9b6b12bb111ce4ed423646665ba595530cafa3fa882248b5c085c8",
+   "seconds": 5.6,
+   "bytes": 497119,
+   "literals": {
+    "literal statements of RDFizer": 1041,
+    "equal to the cell": 1035,
+    "differing from the cell, replaced": 6,
+    "written from the cell": 6,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1ca6b12bf60a843c31976df4cf836e2353b6d17302421e94558c45f07a8d6778",
+   "seconds": 5.8,
+   "bytes": 1239605,
+   "literals": {
+    "literal statements of RDFizer": 2508,
+    "equal to the cell": 2494,
+    "differing from the cell, replaced": 14,
+    "written from the cell": 14,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1d4ae21bdadbacafa8087e019976dde180c346c5d4626772c2b286528336efac",
+   "seconds": 11.5,
+   "bytes": 25348337,
+   "literals": {
+    "literal statements of RDFizer": 51833,
+    "equal to the cell": 51636,
+    "differing from the cell, replaced": 197,
+    "written from the cell": 197,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1d9181cbf15dc6de69d8205043ac7fb48ba5e4b54c1f708065c723cf27007a35",
+   "seconds": 6.1,
+   "bytes": 1076679,
+   "literals": {
+    "literal statements of RDFizer": 2179,
+    "equal to the cell": 2165,
+    "differing from the cell, replaced": 14,
+    "written from the cell": 14,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1e536298d36924deaa926b5f6c325fada14463694ccab8bd3beba8d046ee3739",
+   "seconds": 6.3,
+   "bytes": 121999,
+   "literals": {
+    "literal statements of RDFizer": 256,
+    "equal to the cell": 255,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1f8be32140099a6716ef1487569e7ea25755810e1df0d2cfb14d68327bc1c60a",
+   "seconds": 6.3,
+   "bytes": 364850,
+   "literals": {
+    "literal statements of RDFizer": 759,
+    "equal to the cell": 754,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1fa98f371a1d1178345cac1c8eb105c0c6bea44577bdafee1d07967624ed351b",
+   "seconds": 6.5,
+   "bytes": 181571,
+   "literals": {
+    "literal statements of RDFizer": 369,
+    "equal to the cell": 367,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "1fefba718ed2faf2c082c3295dd2857c950904bef3574d703b79fa6313b86282",
+   "seconds": 6.6,
+   "bytes": 1791104,
+   "literals": {
+    "literal statements of RDFizer": 3553,
+    "equal to the cell": 3521,
+    "differing from the cell, replaced": 32,
+    "written from the cell": 32,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "23abfb6889f5794eaed7acdeffced85b0ace78efd6643e052ae35d4ec4031a78",
+   "seconds": 6.3,
+   "bytes": 19866,
+   "literals": {
+    "literal statements of RDFizer": 47,
+    "equal to the cell": 46,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "24efc1a1dcc0dff765182b937fd2b90ca7a2a29bf18fd570cf5e997d6abd7971",
+   "seconds": 6.5,
+   "bytes": 438601,
+   "literals": {
+    "literal statements of RDFizer": 913,
+    "equal to the cell": 906,
+    "differing from the cell, replaced": 7,
+    "written from the cell": 7,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "25eaf85c42f087a134220856596414458816a032fdcdea1244cceea42fd21adf",
+   "seconds": 6.5,
+   "bytes": 156980,
+   "literals": {
+    "literal statements of RDFizer": 342,
+    "equal to the cell": 339,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "28f957dab7eeeaae1cc0da0c1e8e94b95fff265be5f1ca60a3ffc6bf43254e14",
+   "seconds": 8.3,
+   "bytes": 7986549,
+   "literals": {
+    "literal statements of RDFizer": 15725,
+    "equal to the cell": 15620,
+    "differing from the cell, replaced": 105,
+    "written from the cell": 108,
+    "cells RDFizer left without a statement": 3
+   }
+  },
+  {
+   "name": "2a4e0a03c759820e54ca2a2585a29fc954c8ebe7f5ddcc89a4ac1de2a7892697",
+   "seconds": 7.0,
+   "bytes": 1855885,
+   "literals": {
+    "literal statements of RDFizer": 3837,
+    "equal to the cell": 3822,
+    "differing from the cell, replaced": 15,
+    "written from the cell": 17,
+    "cells RDFizer left without a statement": 2
+   }
+  },
+  {
+   "name": "2ad46b290204e7bf6c768d5af3830c3757dc252c01b01a1baa2c1d3e533eb62f",
+   "seconds": 6.7,
+   "bytes": 133026,
+   "literals": {
+    "literal statements of RDFizer": 295,
+    "equal to the cell": 293,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "2b6290b9ec9e0199863d75426f4eb32800b1dbc4c89274d4f3da3dea703a1dad",
+   "seconds": 10.4,
+   "bytes": 12360439,
+   "literals": {
+    "literal statements of RDFizer": 24296,
+    "equal to the cell": 24170,
+    "differing from the cell, replaced": 126,
+    "written from the cell": 126,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "2b76486984e209c11f1cf97fb481e569a49861310b0d39d97b73f795ae33ab6e",
+   "seconds": 7.7,
+   "bytes": 299661,
+   "literals": {
+    "literal statements of RDFizer": 627,
+    "equal to the cell": 622,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "2c1c5c3ded37a0c429fe5bfae1403cfe267504307074fa018ea57f52691032c5",
+   "seconds": 7.6,
+   "bytes": 426097,
+   "literals": {
+    "literal statements of RDFizer": 879,
+    "equal to the cell": 873,
+    "differing from the cell, replaced": 6,
+    "written from the cell": 6,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "2c6c2c1ffb8347828f1d35f3dd2aac3cafdadbbfbe963f67211a09572c0f3b68",
+   "seconds": 8.1,
+   "bytes": 2815514,
+   "literals": {
+    "literal statements of RDFizer": 5810,
+    "equal to the cell": 5780,
+    "differing from the cell, replaced": 30,
+    "written from the cell": 30,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "2cd44ca721f4ec3724c10a703cc7bea319e1402aa3d6f2b3448fb288878d923b",
+   "seconds": 7.5,
+   "bytes": 213656,
+   "literals": {
+    "literal statements of RDFizer": 439,
+    "equal to the cell": 437,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "2d4596bf5a2293bce12bde125c4c909f40ffa7b4a195087dba8cfc4861260a7d",
+   "seconds": 11.9,
+   "bytes": 16649310,
+   "literals": {
+    "literal statements of RDFizer": 33789,
+    "equal to the cell": 33541,
+    "differing from the cell, replaced": 248,
+    "written from the cell": 248,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "30375018d7b4c3ccf39a5ec35166af0d4c104cf9eb0bcd3687d2f6edd11d5c4b",
+   "seconds": 7.6,
+   "bytes": 606624,
+   "literals": {
+    "literal statements of RDFizer": 1237,
+    "equal to the cell": 1227,
+    "differing from the cell, replaced": 10,
+    "written from the cell": 10,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "30472531b3f28a24f81c229d3f19a7dc136919e092f7e345eed9d4b49f319cdd",
+   "seconds": 7.9,
+   "bytes": 1661096,
+   "literals": {
+    "literal statements of RDFizer": 3367,
+    "equal to the cell": 3341,
+    "differing from the cell, replaced": 26,
+    "written from the cell": 26,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "30bf1540bdb9cf87046c6dc6f24fc53941877cffe81b57fa9bc58e2c90f483fc",
+   "seconds": 7.5,
+   "bytes": 259100,
+   "literals": {
+    "literal statements of RDFizer": 547,
+    "equal to the cell": 545,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "325ce048dd4af110372529dfd9eacb1e168336399abd7ab60dd9026525c6e157",
+   "seconds": 8.1,
+   "bytes": 1323695,
+   "literals": {
+    "literal statements of RDFizer": 2704,
+    "equal to the cell": 2688,
+    "differing from the cell, replaced": 16,
+    "written from the cell": 16,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "345994686c15413d2c2e3bc2493c2960bf7d82a9370193c1b10efa6fc77af626",
+   "seconds": 7.7,
+   "bytes": 356379,
+   "literals": {
+    "literal statements of RDFizer": 705,
+    "equal to the cell": 701,
+    "differing from the cell, replaced": 4,
+    "written from the cell": 4,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "34b7c180146bda56981951ca3bafbe99b5aaf1a22cf3ef08d352ec7bb253e8d9",
+   "seconds": 8.1,
+   "bytes": 174391,
+   "literals": {
+    "literal statements of RDFizer": 324,
+    "equal to the cell": 321,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "3688439c9d67f3f235e544f3292028dd8ad2bc310342e670cb46acc0e52f28d5",
+   "seconds": 8.0,
+   "bytes": 73569,
+   "literals": {
+    "literal statements of RDFizer": 151,
+    "equal to the cell": 150,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "3756890c1e5fc6e4f303d0d69c5e6674192365d99b5559676ac7dc7c72e24ed8",
+   "seconds": 8.9,
+   "bytes": 5183438,
+   "literals": {
+    "literal statements of RDFizer": 10247,
+    "equal to the cell": 10196,
+    "differing from the cell, replaced": 51,
+    "written from the cell": 51,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "388a7d65f585b8208248ff052cc4f6577efb9349c5ac28e18c5d715a21f04071",
+   "seconds": 7.6,
+   "bytes": 91300,
+   "literals": {
+    "literal statements of RDFizer": 189,
+    "equal to the cell": 187,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "3a3d8364f29fea972155f20a2cc2cf45ae217fa9619111a4f3a9251ad1518ef4",
+   "seconds": 8.2,
+   "bytes": 2068166,
+   "literals": {
+    "literal statements of RDFizer": 4250,
+    "equal to the cell": 4234,
+    "differing from the cell, replaced": 16,
+    "written from the cell": 16,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "3a5755a100f79957616489499d8d37b22ab61f389ef45c4dd90cb2ed786ac012",
+   "seconds": 7.6,
+   "bytes": 186110,
+   "literals": {
+    "literal statements of RDFizer": 382,
+    "equal to the cell": 379,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "3b86e275cb249a0104ed0dda3d9b4193607dd13174ce01ec9aac67b625076a90",
+   "seconds": 7.6,
+   "bytes": 111598,
+   "literals": {
+    "literal statements of RDFizer": 238,
+    "equal to the cell": 237,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "3c2193354cb279495862bf4dca9707f30672900d69d3918ab0d2676876bd68c7",
+   "seconds": 7.9,
+   "bytes": 678846,
+   "literals": {
+    "literal statements of RDFizer": 1383,
+    "equal to the cell": 1379,
+    "differing from the cell, replaced": 4,
+    "written from the cell": 4,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "3dbbe6a3a2072efaca31005b05d1cf5526f2dd7b8eda19aa469e53305ecb0580",
+   "seconds": 8.3,
+   "bytes": 1954000,
+   "literals": {
+    "literal statements of RDFizer": 3815,
+    "equal to the cell": 3802,
+    "differing from the cell, replaced": 13,
+    "written from the cell": 13,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "3e59b3f9f18db738e310141eaae57e69a15c1a4d9e65e4de980a0d8350eea667",
+   "seconds": 7.7,
+   "bytes": 291248,
+   "literals": {
+    "literal statements of RDFizer": 598,
+    "equal to the cell": 593,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "3fe093e6738405d4e7d0f0ff5dca80573b3ec9cb2ac77968f08caa1d8b56790a",
+   "seconds": 7.8,
+   "bytes": 326670,
+   "literals": {
+    "literal statements of RDFizer": 649,
+    "equal to the cell": 647,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "404229dfe845796afbe6d76a3c7c5e86afe44a4a11680a8505e8b7f2dd509b39",
+   "seconds": 7.8,
+   "bytes": 151443,
+   "literals": {
+    "literal statements of RDFizer": 322,
+    "equal to the cell": 320,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "40d5e5e79d772240e69a512e31731d4560824c46e221d347bee4333c232e92a6",
+   "seconds": 8.1,
+   "bytes": 1354849,
+   "literals": {
+    "literal statements of RDFizer": 2843,
+    "equal to the cell": 2823,
+    "differing from the cell, replaced": 20,
+    "written from the cell": 20,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "41d65155db70fda8a9c00708e61c3516954286af9e32f949b85d227841180dbb",
+   "seconds": 8.1,
+   "bytes": 2052101,
+   "literals": {
+    "literal statements of RDFizer": 4191,
+    "equal to the cell": 4176,
+    "differing from the cell, replaced": 15,
+    "written from the cell": 15,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "41e0c746effeacd2d3f7d2a404865d0e75895d0d544426894263bfbe31230995",
+   "seconds": 7.5,
+   "bytes": 116281,
+   "literals": {
+    "literal statements of RDFizer": 241,
+    "equal to the cell": 240,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "43133194350434f05ed365ba00a5e53174f7958c09608e3af3dcef4bd7a7d4cc",
+   "seconds": 7.4,
+   "bytes": 185237,
+   "literals": {
+    "literal statements of RDFizer": 394,
+    "equal to the cell": 391,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "43204eb005113090db3476895a76cc14f70698fd23b8582928d6dd3b8f43e10b",
+   "seconds": 12.5,
+   "bytes": 17338509,
+   "literals": {
+    "literal statements of RDFizer": 33905,
+    "equal to the cell": 33749,
+    "differing from the cell, replaced": 156,
+    "written from the cell": 156,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "4341908a2fb31cf0f048522de93013770bef8a78bbf4096db545d6dd1c4c4009",
+   "seconds": 7.4,
+   "bytes": 120352,
+   "literals": {
+    "literal statements of RDFizer": 256,
+    "equal to the cell": 255,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "44336e3b4a21ff8efff461ed12d53a68e5f8aab8e1db51c522edbe9a78a9bc07",
+   "seconds": 8.3,
+   "bytes": 2780668,
+   "literals": {
+    "literal statements of RDFizer": 5754,
+    "equal to the cell": 5734,
+    "differing from the cell, replaced": 20,
+    "written from the cell": 20,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "49b55a405981c081111a252654221827112264c9954c6683ed605378731ee5f7",
+   "seconds": 7.5,
+   "bytes": 209576,
+   "literals": {
+    "literal statements of RDFizer": 415,
+    "equal to the cell": 413,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "4c8026d79c69769417bbd10d31eab8e70d1ce571e76143ac003acbf9ceed9752",
+   "seconds": 7.8,
+   "bytes": 692523,
+   "literals": {
+    "literal statements of RDFizer": 1402,
+    "equal to the cell": 1394,
+    "differing from the cell, replaced": 8,
+    "written from the cell": 8,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "4e1d2b1ed9a083f827a468ac82768833ba9ec73316b28592db9585e4117dc993",
+   "seconds": 7.8,
+   "bytes": 339532,
+   "literals": {
+    "literal statements of RDFizer": 712,
+    "equal to the cell": 706,
+    "differing from the cell, replaced": 6,
+    "written from the cell": 6,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "4ea321b17c51f02a673712af1e290aabf1193a9afe83cff4bd6d248fccbfe663",
+   "seconds": 8.4,
+   "bytes": 2082533,
+   "literals": {
+    "literal statements of RDFizer": 4242,
+    "equal to the cell": 4228,
+    "differing from the cell, replaced": 14,
+    "written from the cell": 14,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "4fff5210763f12ab825417095bafca36bf5dca08cbe30f68ff5a9abdadf5cd83",
+   "seconds": 8.7,
+   "bytes": 2275733,
+   "literals": {
+    "literal statements of RDFizer": 4779,
+    "equal to the cell": 4755,
+    "differing from the cell, replaced": 24,
+    "written from the cell": 24,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "5135b2c5e09711b52576a138e078c3f017dad7147a48872a67c537a637a3582b",
+   "seconds": 8.0,
+   "bytes": 107305,
+   "literals": {
+    "literal statements of RDFizer": 219,
+    "equal to the cell": 216,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "52d9ef3e15b3646dea60e2d34d30d9ad7ac44f0de9e9612367188d98a9734447",
+   "seconds": 8.7,
+   "bytes": 795523,
+   "literals": {
+    "literal statements of RDFizer": 1564,
+    "equal to the cell": 1553,
+    "differing from the cell, replaced": 11,
+    "written from the cell": 11,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "55df69cb5e15708ca62f0dcb287ad33f03018cb8a3f2da57003aaed47cb59daf",
+   "seconds": 8.4,
+   "bytes": 356041,
+   "literals": {
+    "literal statements of RDFizer": 735,
+    "equal to the cell": 731,
+    "differing from the cell, replaced": 4,
+    "written from the cell": 4,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "5791b5adaa3a45d56ec702b09dabbcca228818b389ba10d9f9a77c0d561857bc",
+   "seconds": 7.9,
+   "bytes": 140509,
+   "literals": {
+    "literal statements of RDFizer": 273,
+    "equal to the cell": 270,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "58f849907b52e99bd23af800f8d763a8229c9f259761916e6f9cd2caf9fafd1d",
+   "seconds": 14.4,
+   "bytes": 25082805,
+   "literals": {
+    "literal statements of RDFizer": 50022,
+    "equal to the cell": 49765,
+    "differing from the cell, replaced": 257,
+    "written from the cell": 337,
+    "cells RDFizer left without a statement": 80
+   }
+  },
+  {
+   "name": "59c60b5354b01ad4ecfb29bf1b940b42d5b7a358220c4f9b47b3d179e9236b6c",
+   "seconds": 7.5,
+   "bytes": 106007,
+   "literals": {
+    "literal statements of RDFizer": 223,
+    "equal to the cell": 222,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "59fc5c3dc2cd38bd8fb91ae6b8b1b911a1096459e44a8f00926a016f6d4a5fc3",
+   "seconds": 7.3,
+   "bytes": 86203,
+   "literals": {
+    "literal statements of RDFizer": 172,
+    "equal to the cell": 169,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "5cf0e0777f892a9128c9f9491bf28f56f07455a92f22f5bf170f125cac6bf98d",
+   "seconds": 7.6,
+   "bytes": 2360642,
+   "literals": {
+    "literal statements of RDFizer": 4851,
+    "equal to the cell": 4818,
+    "differing from the cell, replaced": 33,
+    "written from the cell": 33,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "5e23f3626c72f5543147dd190725499e8f7d5b2007877737ada2943d4e13be79",
+   "seconds": 8.4,
+   "bytes": 6285810,
+   "literals": {
+    "literal statements of RDFizer": 12959,
+    "equal to the cell": 12930,
+    "differing from the cell, replaced": 29,
+    "written from the cell": 29,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "5eae3e0f474849aed66b9019e9873e5252bc6c7790b9c74bec42e60967478875",
+   "seconds": 7.1,
+   "bytes": 136563,
+   "literals": {
+    "literal statements of RDFizer": 301,
+    "equal to the cell": 300,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "5ec34bac9b8f489d7ae0417768e749a250668926a23aba05a6f92f4da610f87f",
+   "seconds": 7.4,
+   "bytes": 1522891,
+   "literals": {
+    "literal statements of RDFizer": 3144,
+    "equal to the cell": 3132,
+    "differing from the cell, replaced": 12,
+    "written from the cell": 12,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "5eec0a2bc19e1e1859b20de0ddfa347c22a7455a685fa4850e86c4ee5396088e",
+   "seconds": 8.7,
+   "bytes": 5400265,
+   "literals": {
+    "literal statements of RDFizer": 10596,
+    "equal to the cell": 10539,
+    "differing from the cell, replaced": 57,
+    "written from the cell": 57,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "5eee27e0af711819abf8fcfaeaacd16324674239b729df39e3efbfcc9c69a4c2",
+   "seconds": 7.0,
+   "bytes": 219346,
+   "literals": {
+    "literal statements of RDFizer": 481,
+    "equal to the cell": 480,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "5fe9ed0df1cb7479cd25f5f929eccd70fcb161a4e08487a1e110238384fe54f8",
+   "seconds": 6.8,
+   "bytes": 151740,
+   "literals": {
+    "literal statements of RDFizer": 316,
+    "equal to the cell": 313,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "622d4be06aaedb121f4bba212bedfdfc8c9fdb6d92b7a874dc5affa51650f065",
+   "seconds": 6.7,
+   "bytes": 105679,
+   "literals": {
+    "literal statements of RDFizer": 220,
+    "equal to the cell": 219,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "62f828b957d75b3e72a351a223e5f545019ea68e22754f0e589e99afd9bcadf3",
+   "seconds": 6.8,
+   "bytes": 95687,
+   "literals": {
+    "literal statements of RDFizer": 209,
+    "equal to the cell": 207,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "6342abf554836b9d5e4fb95b38d26c5f98a3ab831ae1050feca2b48a189a459c",
+   "seconds": 7.6,
+   "bytes": 3430689,
+   "literals": {
+    "literal statements of RDFizer": 7048,
+    "equal to the cell": 7012,
+    "differing from the cell, replaced": 36,
+    "written from the cell": 36,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "65dfa44b945ddb9680e26d8ecc11034cf228e5c76b57a547761247dbb090c417",
+   "seconds": 6.8,
+   "bytes": 573826,
+   "literals": {
+    "literal statements of RDFizer": 1171,
+    "equal to the cell": 1155,
+    "differing from the cell, replaced": 16,
+    "written from the cell": 16,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "666578202d037fb54219b9d0edc32532708280f89313338818d2ece423cc3a01",
+   "seconds": 6.7,
+   "bytes": 127955,
+   "literals": {
+    "literal statements of RDFizer": 261,
+    "equal to the cell": 259,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "66b005a6484e5a6e96e40015102d69efc8bc0d0cc9a2a807f86d748d49b3068d",
+   "seconds": 17.1,
+   "bytes": 28954785,
+   "literals": {
+    "literal statements of RDFizer": 58453,
+    "equal to the cell": 58148,
+    "differing from the cell, replaced": 305,
+    "written from the cell": 341,
+    "cells RDFizer left without a statement": 36
+   }
+  },
+  {
+   "name": "66f14f762d9ed93be7e45532f52e341584cfa69a96a4b48ae6ab5277a1a358e7",
+   "seconds": 17.3,
+   "bytes": 30055506,
+   "literals": {
+    "literal statements of RDFizer": 60792,
+    "equal to the cell": 60555,
+    "differing from the cell, replaced": 237,
+    "written from the cell": 237,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "68f7751eb3c27d072534693d41220b811a13c7c7d2d2519a4ca229d673fd0630",
+   "seconds": 6.7,
+   "bytes": 316498,
+   "literals": {
+    "literal statements of RDFizer": 624,
+    "equal to the cell": 621,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "6a504a9edd9562cc946c0467042deebe7788235f72a350965d63ba8c46d57336",
+   "seconds": 6.7,
+   "bytes": 381663,
+   "literals": {
+    "literal statements of RDFizer": 741,
+    "equal to the cell": 736,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "6ba0e79b8d064a0e2e986acb13bb7ed7b3c35478c3748042cbc17dcc8c74ef2d",
+   "seconds": 6.9,
+   "bytes": 294032,
+   "literals": {
+    "literal statements of RDFizer": 612,
+    "equal to the cell": 607,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "6ed52cdf724db04223b4d1c2e62f3c35f6b42bc19bc5e3198277d681d47e1eb9",
+   "seconds": 10.5,
+   "bytes": 8483983,
+   "literals": {
+    "literal statements of RDFizer": 16882,
+    "equal to the cell": 16791,
+    "differing from the cell, replaced": 91,
+    "written from the cell": 92,
+    "cells RDFizer left without a statement": 1
+   }
+  },
+  {
+   "name": "6f7f68aec921e310ba7fe14bb797065b4f312bc45cf52128042491ddf46b435d",
+   "seconds": 6.9,
+   "bytes": 232376,
+   "literals": {
+    "literal statements of RDFizer": 489,
+    "equal to the cell": 487,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "6f84a35723de1c42229f3511fb7e603de84b87f73f63b37ba97d1cf22ed7bba0",
+   "seconds": 6.9,
+   "bytes": 414576,
+   "literals": {
+    "literal statements of RDFizer": 871,
+    "equal to the cell": 864,
+    "differing from the cell, replaced": 7,
+    "written from the cell": 7,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "70974261f90a2ba71d4c3c4cf4f97e809f121e3d9bdec0324575b3e3bea9a827",
+   "seconds": 6.9,
+   "bytes": 84025,
+   "literals": {
+    "literal statements of RDFizer": 177,
+    "equal to the cell": 176,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "7194c645ef178ece84a513c58d06db7c7f501aea13ae4e71c7d2f60bccf020c5",
+   "seconds": 7.1,
+   "bytes": 121305,
+   "literals": {
+    "literal statements of RDFizer": 241,
+    "equal to the cell": 240,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "72436ee376a65a4b00b92cf367104bc08a3f4c3229c4184d6cdbbd4a1bf2cdef",
+   "seconds": 8.3,
+   "bytes": 3954045,
+   "literals": {
+    "literal statements of RDFizer": 7955,
+    "equal to the cell": 7932,
+    "differing from the cell, replaced": 23,
+    "written from the cell": 23,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "75211227f915829b65380f8d4782fd339259cd80265d4056a786fc79a75920be",
+   "seconds": 7.2,
+   "bytes": 783846,
+   "literals": {
+    "literal statements of RDFizer": 1617,
+    "equal to the cell": 1601,
+    "differing from the cell, replaced": 16,
+    "written from the cell": 16,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "768e18f1eeabdbc60efa436a98e404979a7b66e6f8b22133183e14bad0dcbfba",
+   "seconds": 12.1,
+   "bytes": 19704313,
+   "literals": {
+    "literal statements of RDFizer": 40251,
+    "equal to the cell": 40063,
+    "differing from the cell, replaced": 188,
+    "written from the cell": 188,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "79f2676ee86add579bf0433ab5e6895da573c02dc72c784d5c763b728dc54a5f",
+   "seconds": 7.2,
+   "bytes": 129023,
+   "literals": {
+    "literal statements of RDFizer": 271,
+    "equal to the cell": 270,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "7aec4ec1131889ac540caed507eb9b2996e7d4c1bcf3ca4e1283145519329692",
+   "seconds": 7.0,
+   "bytes": 260689,
+   "literals": {
+    "literal statements of RDFizer": 588,
+    "equal to the cell": 586,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "7f4776206d286e4ec8e018724da8a5df352838ac8a42b37807a2ccbb39ad9318",
+   "seconds": 6.9,
+   "bytes": 273452,
+   "literals": {
+    "literal statements of RDFizer": 543,
+    "equal to the cell": 541,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "81f4d36355979a30fb4d7b1c6d1ab118cfc89688d44885b6cbf33e1fb0cec66a",
+   "seconds": 7.0,
+   "bytes": 183803,
+   "literals": {
+    "literal statements of RDFizer": 409,
+    "equal to the cell": 408,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "82e1217ba41c477dc9e61dfc070d0ce8ef0cb5a159e0b5356c4c7fab15880f27",
+   "seconds": 7.9,
+   "bytes": 1990404,
+   "literals": {
+    "literal statements of RDFizer": 4175,
+    "equal to the cell": 4163,
+    "differing from the cell, replaced": 12,
+    "written from the cell": 12,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "83af96dfb237112dd4c905ab5fe76468448ba0009b2159415f925add810370e1",
+   "seconds": 7.2,
+   "bytes": 106319,
+   "literals": {
+    "literal statements of RDFizer": 222,
+    "equal to the cell": 221,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "842f77a6cbac8f668c19713f8e9ae281474a0bd50eb8fcc6d2f0045cb6a17d98",
+   "seconds": 7.4,
+   "bytes": 125562,
+   "literals": {
+    "literal statements of RDFizer": 270,
+    "equal to the cell": 268,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "857c6d37df94ad6a4b1e0cf59d9f14ed54f7ca28e8caab8c6a7f09569baaa218",
+   "seconds": 8.0,
+   "bytes": 3101998,
+   "literals": {
+    "literal statements of RDFizer": 6375,
+    "equal to the cell": 6354,
+    "differing from the cell, replaced": 21,
+    "written from the cell": 21,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "8644a19dd89800ab0bd9fc8ae413c6c19751a9f87292c1839da271bad88b7d87",
+   "seconds": 7.3,
+   "bytes": 125242,
+   "literals": {
+    "literal statements of RDFizer": 274,
+    "equal to the cell": 273,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "882e1e945368435b88e8d1385c9b3a9ad8cf95ea954d557a01ef7370d34e5560",
+   "seconds": 8.0,
+   "bytes": 2446278,
+   "literals": {
+    "literal statements of RDFizer": 4941,
+    "equal to the cell": 4916,
+    "differing from the cell, replaced": 25,
+    "written from the cell": 25,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "8a5895ffaacb530b78ba2ae2c01d2cdc00e6ce005a62d10ee233e8d29de57d3a",
+   "seconds": 7.4,
+   "bytes": 457291,
+   "literals": {
+    "literal statements of RDFizer": 884,
+    "equal to the cell": 880,
+    "differing from the cell, replaced": 4,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 1
+   }
+  },
+  {
+   "name": "8f1776af086c6acc9775b511d2fafb13911dcd7b185e5e66d6702803d7f0773b",
+   "seconds": 7.3,
+   "bytes": 109445,
+   "literals": {
+    "literal statements of RDFizer": 211,
+    "equal to the cell": 210,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "8ff62589c7ad018eb3aef106a2d2acfee7b077a9b6e42c24e9452a8ebb2d7d7e",
+   "seconds": 7.7,
+   "bytes": 2356191,
+   "literals": {
+    "literal statements of RDFizer": 4788,
+    "equal to the cell": 4749,
+    "differing from the cell, replaced": 39,
+    "written from the cell": 41,
+    "cells RDFizer left without a statement": 2
+   }
+  },
+  {
+   "name": "90092ff51859d324c36566b973c4b385eac817b5379ba8a6b14c0cd287b0d14e",
+   "seconds": 6.9,
+   "bytes": 100730,
+   "literals": {
+    "literal statements of RDFizer": 199,
+    "equal to the cell": 198,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "90271485ddd3f64810132e98291699d00bfa65c082c1cde6dbc256e7b35ffeed",
+   "seconds": 7.2,
+   "bytes": 1375342,
+   "literals": {
+    "literal statements of RDFizer": 2817,
+    "equal to the cell": 2804,
+    "differing from the cell, replaced": 13,
+    "written from the cell": 13,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "9095bd311408d7f0f09555dc49e1f61092b4537ad3509deda2ad73c12f9533e0",
+   "seconds": 6.9,
+   "bytes": 377702,
+   "literals": {
+    "literal statements of RDFizer": 782,
+    "equal to the cell": 778,
+    "differing from the cell, replaced": 4,
+    "written from the cell": 4,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "924c2da51ceae5d922db75fc2edd321332da9164d19631c3ee4af7b6f5e5fa74",
+   "seconds": 6.7,
+   "bytes": 116260,
+   "literals": {
+    "literal statements of RDFizer": 242,
+    "equal to the cell": 241,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "94528d5c5d2a949591a69f6ff5f079159c32cdd49d6e083a385465cb2ac48b7c",
+   "seconds": 6.9,
+   "bytes": 117413,
+   "literals": {
+    "literal statements of RDFizer": 235,
+    "equal to the cell": 234,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "94c1ad49868f6541828541d0dbd53ab18e6779a1e11d420fa2164ab6120c5d01",
+   "seconds": 7.8,
+   "bytes": 3979086,
+   "literals": {
+    "literal statements of RDFizer": 7797,
+    "equal to the cell": 7774,
+    "differing from the cell, replaced": 23,
+    "written from the cell": 23,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "976e11bd943dbbb6b4799d51517f0fe0f36b100bea77dc6ace0a0eab27383abc",
+   "seconds": 6.8,
+   "bytes": 87593,
+   "literals": {
+    "literal statements of RDFizer": 192,
+    "equal to the cell": 190,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "97cd7669b4c57bd723be94869f672e531aa296b1ac4bbed28bbb3278ae80088b",
+   "seconds": 6.9,
+   "bytes": 337575,
+   "literals": {
+    "literal statements of RDFizer": 703,
+    "equal to the cell": 697,
+    "differing from the cell, replaced": 6,
+    "written from the cell": 6,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "993d8cbc71c1c2d76f68055863e18deea6bc2703776cba51253c1e672a03b691",
+   "seconds": 8.4,
+   "bytes": 7833959,
+   "literals": {
+    "literal statements of RDFizer": 16759,
+    "equal to the cell": 16687,
+    "differing from the cell, replaced": 72,
+    "written from the cell": 139,
+    "cells RDFizer left without a statement": 67
+   }
+  },
+  {
+   "name": "99dae3cbec6654ed40a504701763ad62d504bfea505ac8602e77ce870b714a63",
+   "seconds": 6.4,
+   "bytes": 193411,
+   "literals": {
+    "literal statements of RDFizer": 409,
+    "equal to the cell": 406,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "99e9127436e59946e2c9458028ed4084e7a671000f0b785879cba2f2b45d8362",
+   "seconds": 7.7,
+   "bytes": 5087317,
+   "literals": {
+    "literal statements of RDFizer": 10489,
+    "equal to the cell": 10449,
+    "differing from the cell, replaced": 40,
+    "written from the cell": 47,
+    "cells RDFizer left without a statement": 7
+   }
+  },
+  {
+   "name": "9ba667b45ecb853e7e3499fdf05bfde8595b0e8744d29aa48be4532f8612691d",
+   "seconds": 6.4,
+   "bytes": 121177,
+   "literals": {
+    "literal statements of RDFizer": 253,
+    "equal to the cell": 252,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a15aaba208c0cb0da0c17216799fce847c2cf89193e3375da66f380850e1240b",
+   "seconds": 6.9,
+   "bytes": 1501798,
+   "literals": {
+    "literal statements of RDFizer": 3007,
+    "equal to the cell": 2994,
+    "differing from the cell, replaced": 13,
+    "written from the cell": 13,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a3725daedc38a7c806b08a843657159c8ab6ee8b73d3ae3d7fc95f7a27f3102c",
+   "seconds": 6.6,
+   "bytes": 243070,
+   "literals": {
+    "literal statements of RDFizer": 486,
+    "equal to the cell": 484,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a3754f98eadc01936dec9951f3d5bc2d61fc7081247ef2d28c130fc6b12a1cdd",
+   "seconds": 6.8,
+   "bytes": 109288,
+   "literals": {
+    "literal statements of RDFizer": 210,
+    "equal to the cell": 208,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a52547889cbd954637552945d827822b9759f26fd2150cb9d7b0d48a6bde281b",
+   "seconds": 7.2,
+   "bytes": 2516973,
+   "literals": {
+    "literal statements of RDFizer": 5130,
+    "equal to the cell": 5100,
+    "differing from the cell, replaced": 30,
+    "written from the cell": 30,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a780129fbbd8f05416e3a7a656a2d048b4b6fc3bb9d2043a394b30e11eaad1e3",
+   "seconds": 7.0,
+   "bytes": 429172,
+   "literals": {
+    "literal statements of RDFizer": 864,
+    "equal to the cell": 859,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a81565fe67d1599dc9f06042b2cef1397cb53a3e3a84f0afff2172cdee675bdf",
+   "seconds": 6.6,
+   "bytes": 134555,
+   "literals": {
+    "literal statements of RDFizer": 274,
+    "equal to the cell": 272,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a87408716214d53d13c9ba8e0a71ed128e432427b9fd19f3db741ec2ad3ae9e5",
+   "seconds": 6.7,
+   "bytes": 973443,
+   "literals": {
+    "literal statements of RDFizer": 2000,
+    "equal to the cell": 1992,
+    "differing from the cell, replaced": 8,
+    "written from the cell": 8,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a8bb3e0e0fb44bba9ae97a1c9fdc29fbb6d6ba369e97a463234b9c84bf01fb89",
+   "seconds": 6.7,
+   "bytes": 402590,
+   "literals": {
+    "literal statements of RDFizer": 847,
+    "equal to the cell": 842,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a8d659f172c05b122e27312303d3c4eaa6ba9016d4e238301602aaafdcfb934c",
+   "seconds": 7.3,
+   "bytes": 2471876,
+   "literals": {
+    "literal statements of RDFizer": 4998,
+    "equal to the cell": 4966,
+    "differing from the cell, replaced": 32,
+    "written from the cell": 32,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a8f149c465b88e4868c051ad494d4b4c2fa23b9818cd3b95c5c2139adcb27257",
+   "seconds": 7.0,
+   "bytes": 552560,
+   "literals": {
+    "literal statements of RDFizer": 1105,
+    "equal to the cell": 1099,
+    "differing from the cell, replaced": 6,
+    "written from the cell": 6,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "a99cd65a5c358b553b715b29c09f1ab69bd671a8460d517ca6fb3a1cda5fc2ed",
+   "seconds": 6.8,
+   "bytes": 390831,
+   "literals": {
+    "literal statements of RDFizer": 798,
+    "equal to the cell": 793,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "abadfcfbc16e11b187672334aa71279940713dac380b18bfb22462fdcf326a62",
+   "seconds": 6.7,
+   "bytes": 138413,
+   "literals": {
+    "literal statements of RDFizer": 295,
+    "equal to the cell": 294,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "abca40f027b718f8665e65cf02f41a425f066301cb51723e10fb872c06fde644",
+   "seconds": 6.7,
+   "bytes": 84340,
+   "literals": {
+    "literal statements of RDFizer": 186,
+    "equal to the cell": 185,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "acb201d73848ec3261a3da53c160433cbcf8c36a2d098b15ee7742ab86ebd687",
+   "seconds": 6.7,
+   "bytes": 1091652,
+   "literals": {
+    "literal statements of RDFizer": 2227,
+    "equal to the cell": 2214,
+    "differing from the cell, replaced": 13,
+    "written from the cell": 13,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "adffd3f361c095d55cd414b9ace2030ef3b8601e9d7bbaad891fdee917a5e63d",
+   "seconds": 6.8,
+   "bytes": 2030416,
+   "literals": {
+    "literal statements of RDFizer": 4179,
+    "equal to the cell": 4159,
+    "differing from the cell, replaced": 20,
+    "written from the cell": 34,
+    "cells RDFizer left without a statement": 14
+   }
+  },
+  {
+   "name": "ae9e7d0d0b66973ac1b9b12439bff120a615e932f8fefb57046b387c203d2960",
+   "seconds": 6.5,
+   "bytes": 115632,
+   "literals": {
+    "literal statements of RDFizer": 252,
+    "equal to the cell": 250,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "af1237246c19baac0eb1a5c9985105cb6f2f300cfa8d4a924b108ae26c046b4c",
+   "seconds": 6.5,
+   "bytes": 722557,
+   "literals": {
+    "literal statements of RDFizer": 1461,
+    "equal to the cell": 1457,
+    "differing from the cell, replaced": 4,
+    "written from the cell": 4,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "b095da77437367999d9b495c370795dff071da4f2c06a9cf9d56a2ef782eddc5",
+   "seconds": 6.7,
+   "bytes": 127201,
+   "literals": {
+    "literal statements of RDFizer": 271,
+    "equal to the cell": 270,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "b23bfd980c073a43216b87a4b44678cc68fe57fb637f71153004fc7654611af3",
+   "seconds": 6.7,
+   "bytes": 121851,
+   "literals": {
+    "literal statements of RDFizer": 250,
+    "equal to the cell": 249,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "b29f299caf695e4d1a260496f956e83a1483db61e441c35be8c74d610987aa64",
+   "seconds": 7.7,
+   "bytes": 4197251,
+   "literals": {
+    "literal statements of RDFizer": 8327,
+    "equal to the cell": 8276,
+    "differing from the cell, replaced": 51,
+    "written from the cell": 52,
+    "cells RDFizer left without a statement": 1
+   }
+  },
+  {
+   "name": "b3712b061955f3241868a1c3e487846006d434fa568dc482b8420e04c1e30914",
+   "seconds": 6.8,
+   "bytes": 297188,
+   "literals": {
+    "literal statements of RDFizer": 595,
+    "equal to the cell": 584,
+    "differing from the cell, replaced": 11,
+    "written from the cell": 11,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "b7055603233c1c0f4eb95d296872d2466b7c6c1ce628b32a168905ebfc01f3e7",
+   "seconds": 7.6,
+   "bytes": 3076634,
+   "literals": {
+    "literal statements of RDFizer": 6062,
+    "equal to the cell": 6013,
+    "differing from the cell, replaced": 49,
+    "written from the cell": 49,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "b7674ebe3f1bd3a35b1d848ea997acdc579356e108b832df335633419373bef8",
+   "seconds": 6.6,
+   "bytes": 122873,
+   "literals": {
+    "literal statements of RDFizer": 241,
+    "equal to the cell": 240,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "b93693b6b6ba02a411c81792267b4938b59954cc550f64e139fd7c891d516fcb",
+   "seconds": 6.7,
+   "bytes": 144023,
+   "literals": {
+    "literal statements of RDFizer": 304,
+    "equal to the cell": 302,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "ba7d2b1f92aad8b9f3cda9f3bad3decd664d776dc42f0f66c611534ea613ffb3",
+   "seconds": 6.8,
+   "bytes": 364746,
+   "literals": {
+    "literal statements of RDFizer": 739,
+    "equal to the cell": 733,
+    "differing from the cell, replaced": 6,
+    "written from the cell": 6,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "be1f1819e0ea692bb7a9a14bf4037a021e8de62cfc8f39b023e51a0248ae1d8b",
+   "seconds": 6.8,
+   "bytes": 164850,
+   "literals": {
+    "literal statements of RDFizer": 363,
+    "equal to the cell": 362,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "bf58f8d4264b546d8bfe5ad3bfd6e1f766dc7ae85f0a9b365eb4866f3108c09d",
+   "seconds": 7.5,
+   "bytes": 1481670,
+   "literals": {
+    "literal statements of RDFizer": 3006,
+    "equal to the cell": 2992,
+    "differing from the cell, replaced": 14,
+    "written from the cell": 14,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c2712b0423ec0753ccdaa70323e5064fb4cd2e48f066e3115dad623417d5da71",
+   "seconds": 7.9,
+   "bytes": 2480240,
+   "literals": {
+    "literal statements of RDFizer": 5108,
+    "equal to the cell": 5081,
+    "differing from the cell, replaced": 27,
+    "written from the cell": 27,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c4cec2818f9424f122bce142c7f9975458e27f79696331be8af66a563445c58e",
+   "seconds": 7.5,
+   "bytes": 294003,
+   "literals": {
+    "literal statements of RDFizer": 595,
+    "equal to the cell": 590,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c64833b8bc8651d04cc5009d9b0fc443ff1f60cab575c8b000d7e65df7e941ad",
+   "seconds": 7.9,
+   "bytes": 3474513,
+   "literals": {
+    "literal statements of RDFizer": 7162,
+    "equal to the cell": 7134,
+    "differing from the cell, replaced": 28,
+    "written from the cell": 28,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c6521bfd3e4158800c36d10d7c86f5d6e0f2701e692d802fd136c1b0c05de1fd",
+   "seconds": 7.1,
+   "bytes": 88397,
+   "literals": {
+    "literal statements of RDFizer": 165,
+    "equal to the cell": 164,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c76297e82356bde870fd685da271baa25777eaf6adf8927e3024f522c093c2a2",
+   "seconds": 7.2,
+   "bytes": 180457,
+   "literals": {
+    "literal statements of RDFizer": 388,
+    "equal to the cell": 386,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c779493e6901b281850931d2351177c95adb7c4e2fb5257771c5d1eb35791ffb",
+   "seconds": 7.3,
+   "bytes": 77681,
+   "literals": {
+    "literal statements of RDFizer": 169,
+    "equal to the cell": 168,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c78f4cc6e8d87de80eaae4aa20dab3dac61333191448b4b45fbbb6bb92175224",
+   "seconds": 7.2,
+   "bytes": 388637,
+   "literals": {
+    "literal statements of RDFizer": 795,
+    "equal to the cell": 790,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c7b78000a6ae0ca2a1009fab6be8ee1ba4753797692747fd8c1293c2ecf59c64",
+   "seconds": 8.1,
+   "bytes": 3461459,
+   "literals": {
+    "literal statements of RDFizer": 6899,
+    "equal to the cell": 6876,
+    "differing from the cell, replaced": 23,
+    "written from the cell": 23,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c84279c52a6fa375f1a49b60abbbbae2231e0f3be2dfa2d9ea879b16eef77738",
+   "seconds": 7.7,
+   "bytes": 2492988,
+   "literals": {
+    "literal statements of RDFizer": 5187,
+    "equal to the cell": 5171,
+    "differing from the cell, replaced": 16,
+    "written from the cell": 16,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c9b622e59086338ff07ae7c00f273349004a77a33c1fd11d20321aef88adfc3c",
+   "seconds": 8.3,
+   "bytes": 6356702,
+   "literals": {
+    "literal statements of RDFizer": 12369,
+    "equal to the cell": 12282,
+    "differing from the cell, replaced": 87,
+    "written from the cell": 87,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "c9f3e469dfc95c2526bfdf9df9c0c4666cb9ef666259b0f74ec941db8b78662b",
+   "seconds": 7.0,
+   "bytes": 135810,
+   "literals": {
+    "literal statements of RDFizer": 292,
+    "equal to the cell": 291,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e",
+   "seconds": 8.3,
+   "bytes": 8099989,
+   "literals": {
+    "literal statements of RDFizer": 16190,
+    "equal to the cell": 16135,
+    "differing from the cell, replaced": 55,
+    "written from the cell": 55,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "ceae59d07d40ffd8c12ec4cc2a2fb874fd59b65724de8dbd2eab1b747efe9b14",
+   "seconds": 7.1,
+   "bytes": 1731008,
+   "literals": {
+    "literal statements of RDFizer": 3558,
+    "equal to the cell": 3538,
+    "differing from the cell, replaced": 20,
+    "written from the cell": 20,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "cfb1a60c41ecc5928a31e4e725fe9fe5eac3fbd0c321ce2d39c2c44543bbc84e",
+   "seconds": 6.8,
+   "bytes": 189003,
+   "literals": {
+    "literal statements of RDFizer": 403,
+    "equal to the cell": 401,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "d06d4d37b9d12572838e4975f78d68ada14fd6c605ed9d3ae1fd8621d9d681c6",
+   "seconds": 7.2,
+   "bytes": 2787868,
+   "literals": {
+    "literal statements of RDFizer": 6035,
+    "equal to the cell": 6007,
+    "differing from the cell, replaced": 28,
+    "written from the cell": 28,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "d1710bde778e9e1be7f11ed2fef05ae0e7ef558d8677a37c27ae7f454230f712",
+   "seconds": 14.4,
+   "bytes": 32001808,
+   "literals": {
+    "literal statements of RDFizer": 65353,
+    "equal to the cell": 65060,
+    "differing from the cell, replaced": 293,
+    "written from the cell": 293,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "d29f3f6dc8a46fed6e74730075ee5cba4f10b31166aeb579161a61e406a907a9",
+   "seconds": 6.8,
+   "bytes": 250409,
+   "literals": {
+    "literal statements of RDFizer": 493,
+    "equal to the cell": 489,
+    "differing from the cell, replaced": 4,
+    "written from the cell": 4,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "d2f60de7dd122a2a340f572e388f2517c62899c762e90ddc93b07d00446086fd",
+   "seconds": 6.6,
+   "bytes": 140124,
+   "literals": {
+    "literal statements of RDFizer": 294,
+    "equal to the cell": 293,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "d30b2e95fb9d7d7778de8f39f87fde424e1edcdcec29e5931d37a4644749a1db",
+   "seconds": 14.7,
+   "bytes": 30429403,
+   "literals": {
+    "literal statements of RDFizer": 64643,
+    "equal to the cell": 64480,
+    "differing from the cell, replaced": 163,
+    "written from the cell": 163,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "d321e808d3bda90a8fbcaefa2d024a95aad133dde758758e8ddbfec49fdf8e92",
+   "seconds": 6.4,
+   "bytes": 632099,
+   "literals": {
+    "literal statements of RDFizer": 1305,
+    "equal to the cell": 1298,
+    "differing from the cell, replaced": 7,
+    "written from the cell": 7,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "d37603c4873cfeeea6b15a132fe96dd8f9526b7935a7e82dc39d2c1df9b50b75",
+   "seconds": 7.5,
+   "bytes": 4750786,
+   "literals": {
+    "literal statements of RDFizer": 9876,
+    "equal to the cell": 9853,
+    "differing from the cell, replaced": 23,
+    "written from the cell": 23,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "d3a42aadc30528158231ce61d9b88a615e4ae24e4abdc5053d816c2a37124960",
+   "seconds": 6.4,
+   "bytes": 128445,
+   "literals": {
+    "literal statements of RDFizer": 262,
+    "equal to the cell": 261,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "d42b30db37cbfe52db10b9370d4fd84f0b43d0cb8a6a927f59d69ca52ab096e7",
+   "seconds": 6.8,
+   "bytes": 429002,
+   "literals": {
+    "literal statements of RDFizer": 888,
+    "equal to the cell": 883,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "d7ca9e6f25c3284faaf3744794cfac52dfd78a4177e6fb9f7e139b41f858b47f",
+   "seconds": 8.2,
+   "bytes": 4652370,
+   "literals": {
+    "literal statements of RDFizer": 9554,
+    "equal to the cell": 9472,
+    "differing from the cell, replaced": 82,
+    "written from the cell": 82,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "e13802af5df455d97ae79b9c917bbe0bbb883e6a95e3a195374c67797d862926",
+   "seconds": 6.9,
+   "bytes": 252374,
+   "literals": {
+    "literal statements of RDFizer": 517,
+    "equal to the cell": 515,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "e2c209fcba1343d22dbdb8dda53553370304b52ffdfd18d7c1b3f3e3d8d81e5e",
+   "seconds": 7.1,
+   "bytes": 207431,
+   "literals": {
+    "literal statements of RDFizer": 450,
+    "equal to the cell": 445,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "e31d991df39650d53218d45d7f225582c91bf2eafa3de6635d0471f74ef19d64",
+   "seconds": 8.4,
+   "bytes": 4254934,
+   "literals": {
+    "literal statements of RDFizer": 8761,
+    "equal to the cell": 8721,
+    "differing from the cell, replaced": 40,
+    "written from the cell": 40,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "e5f20076152902f9b102f37b1a83cdc79baea0d42000f6c76a83acfae0e39670",
+   "seconds": 9.0,
+   "bytes": 6215006,
+   "literals": {
+    "literal statements of RDFizer": 13496,
+    "equal to the cell": 13458,
+    "differing from the cell, replaced": 38,
+    "written from the cell": 49,
+    "cells RDFizer left without a statement": 11
+   }
+  },
+  {
+   "name": "e607b4bce9c04545c9a20c9b917a35ee02ee50b1efae569a1e05fac364977825",
+   "seconds": 7.5,
+   "bytes": 125623,
+   "literals": {
+    "literal statements of RDFizer": 265,
+    "equal to the cell": 264,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "e7bd8a9769fcd2b5f1c1b7dc09ae49052c5524e2a476d7932ca6a05a0e55561b",
+   "seconds": 8.6,
+   "bytes": 4405288,
+   "literals": {
+    "literal statements of RDFizer": 9281,
+    "equal to the cell": 9187,
+    "differing from the cell, replaced": 94,
+    "written from the cell": 94,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "e80862707140014ae554769409bcfb08f392edc24731a64a20993dc20e0edbd7",
+   "seconds": 10.5,
+   "bytes": 11602512,
+   "literals": {
+    "literal statements of RDFizer": 23851,
+    "equal to the cell": 23756,
+    "differing from the cell, replaced": 95,
+    "written from the cell": 103,
+    "cells RDFizer left without a statement": 8
+   }
+  },
+  {
+   "name": "eb71d0225b521afb69986d616920d7e99e34b7994eb7989522ab4b5b7deff190",
+   "seconds": 8.9,
+   "bytes": 4876276,
+   "literals": {
+    "literal statements of RDFizer": 10036,
+    "equal to the cell": 9977,
+    "differing from the cell, replaced": 59,
+    "written from the cell": 59,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "ec19ab8fd6ae9af0fc28aa8ca573b3b7707a3a773e1bf3cc6d9235b138ab86dc",
+   "seconds": 7.2,
+   "bytes": 123982,
+   "literals": {
+    "literal statements of RDFizer": 269,
+    "equal to the cell": 268,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "ec5026bb3ad00d0b41a51f25649d88162ba1fa206a906217db40318432848b58",
+   "seconds": 7.6,
+   "bytes": 169099,
+   "literals": {
+    "literal statements of RDFizer": 354,
+    "equal to the cell": 352,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "f018fdfdcad01351dc4b8cf46c261b860149baa277d86d660d943b16f2ad7723",
+   "seconds": 7.6,
+   "bytes": 723912,
+   "literals": {
+    "literal statements of RDFizer": 1507,
+    "equal to the cell": 1504,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "f1b0bb8384a3c92d42910c42be600f4c75ba85a0582bd0966b63e8bc7ce5a405",
+   "seconds": 7.5,
+   "bytes": 198116,
+   "literals": {
+    "literal statements of RDFizer": 427,
+    "equal to the cell": 424,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "f31eeb92b4c69a6fa83ca1ed9e29522a23837921b228216beab22458e39b5324",
+   "seconds": 7.6,
+   "bytes": 1777865,
+   "literals": {
+    "literal statements of RDFizer": 3712,
+    "equal to the cell": 3703,
+    "differing from the cell, replaced": 9,
+    "written from the cell": 19,
+    "cells RDFizer left without a statement": 10
+   }
+  },
+  {
+   "name": "f38d338cf77a22cfe29f627234b781b57319a0a28d4673ebb844f13880c2722b",
+   "seconds": 7.9,
+   "bytes": 2181025,
+   "literals": {
+    "literal statements of RDFizer": 4438,
+    "equal to the cell": 4407,
+    "differing from the cell, replaced": 31,
+    "written from the cell": 31,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "f4bfee74bbe5a72fc68b56dd7772983d3c474a06f108cb810264a1d42c1afb56",
+   "seconds": 8.0,
+   "bytes": 776964,
+   "literals": {
+    "literal statements of RDFizer": 1608,
+    "equal to the cell": 1603,
+    "differing from the cell, replaced": 5,
+    "written from the cell": 5,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "f5aa3a90b3855412b9af7237de45c00a3ca3016eaa7a639bf1aeddb875c973af",
+   "seconds": 8.0,
+   "bytes": 105032,
+   "literals": {
+    "literal statements of RDFizer": 219,
+    "equal to the cell": 217,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "f7085902cc5910906dd1d1f3081a69d94def186e39ed2f73e65d72e19d80fcb9",
+   "seconds": 7.7,
+   "bytes": 124001,
+   "literals": {
+    "literal statements of RDFizer": 261,
+    "equal to the cell": 260,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "f77450cccf16be137354e5042da9fcffc8a516e21d112682b2a3afb821ec1e1e",
+   "seconds": 7.6,
+   "bytes": 238241,
+   "literals": {
+    "literal statements of RDFizer": 516,
+    "equal to the cell": 514,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "f849160a95fd2bd3d9416ab697fb034dd1d7e47b35a82a65b3d72eddc9612bd7",
+   "seconds": 7.5,
+   "bytes": 212788,
+   "literals": {
+    "literal statements of RDFizer": 467,
+    "equal to the cell": 465,
+    "differing from the cell, replaced": 2,
+    "written from the cell": 2,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "f9e028d12fa082af28439dc9be0506de65435615529be265c8c6381e09f8e3d2",
+   "seconds": 7.2,
+   "bytes": 147951,
+   "literals": {
+    "literal statements of RDFizer": 312,
+    "equal to the cell": 311,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "facb630377c4f893273ba94c7093b2a7a1b1cc7c45a316a5377dbb52d4cdffe8",
+   "seconds": 7.8,
+   "bytes": 3312331,
+   "literals": {
+    "literal statements of RDFizer": 6951,
+    "equal to the cell": 6933,
+    "differing from the cell, replaced": 18,
+    "written from the cell": 18,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "fad357e4df0e0242583065859612c2daa68298e698b6a9ff321e6ac9181300cb",
+   "seconds": 7.2,
+   "bytes": 127153,
+   "literals": {
+    "literal statements of RDFizer": 270,
+    "equal to the cell": 269,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "fcaa8bf6cf2180d2f818abb91d43f6ee249a2a1e4f72b1ca735e4cc6e42be882",
+   "seconds": 7.6,
+   "bytes": 3055823,
+   "literals": {
+    "literal statements of RDFizer": 6487,
+    "equal to the cell": 6478,
+    "differing from the cell, replaced": 9,
+    "written from the cell": 9,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "fe13e5ca2d57801a1874905e5bb8b4847faff548c437bee37fae52473e381f22",
+   "seconds": 7.3,
+   "bytes": 847730,
+   "literals": {
+    "literal statements of RDFizer": 1786,
+    "equal to the cell": 1783,
+    "differing from the cell, replaced": 3,
+    "written from the cell": 3,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "fe324c670aeab63972226f82924e5de447877963b5fea765fd3d75874078fd6b",
+   "seconds": 7.1,
+   "bytes": 121219,
+   "literals": {
+    "literal statements of RDFizer": 251,
+    "equal to the cell": 250,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "fe6e379db81338a80f225f90de0f51499e07926ed0501296344166afba9f6b63",
+   "seconds": 6.4,
+   "bytes": 128194,
+   "literals": {
+    "literal statements of RDFizer": 272,
+    "equal to the cell": 271,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "ffe0bc58bf9c332ff0dbaad1f153391e46da7c3af1dc2af48210d14a6666770a",
+   "seconds": 5.4,
+   "bytes": 126514,
+   "literals": {
+    "literal statements of RDFizer": 270,
+    "equal to the cell": 269,
+    "differing from the cell, replaced": 1,
+    "written from the cell": 1,
+    "cells RDFizer left without a statement": 0
+   }
+  },
+  {
+   "name": "_concepts",
+   "seconds": 6.6,
+   "bytes": 13549270,
+   "literals": {
+    "literal statements of RDFizer": 67296,
+    "equal to the cell": 67182,
+    "differing from the cell, replaced": 114,
+    "written from the cell": 116,
+    "cells RDFizer left without a statement": 2
+   }
+  }
+ ]
+}

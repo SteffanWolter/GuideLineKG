@@ -1,0 +1,17 @@
+# What the two steps give together: the normative assertions of step 3 in one guideline document, with the UMLS
+# concept and the semantic type of each entity they are about. Concept and type come from step 5: the entity is the
+# same span as a page mention, and the page mention has a UMLS concept.
+PREFIX ds: <http://digistrucmed.org/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?assertion ?role ?entityText ?cui ?conceptName ?typeName WHERE {
+  <http://digistrucmed.org/guideline/001e8c5a94b5b58f062af82e479fcdd57a0282d84242b143b353e3b5b2029c05> ds:hasPage ?page .
+  ?page ds:hasPageMention ?mention .
+  ?mention ds:alignedEntity ?entity ; ds:inTextUnit ?textUnit ; ds:hasAcceptedUmlsConcept ?concept .
+  ?concept ds:umlsCui ?cui ; ds:umlsCanonicalName ?conceptName ; ds:hasSemanticType ?type .
+  ?type rdfs:label ?typeName .
+  ?textUnit ds:hasNormativeAssertion ?assertion .                                      # step 3
+  ?assertion ?role ?entity .                                                           # step 3
+  ?entity rdfs:label ?entityText .
+  FILTER(?role IN (ds:hasTargetEntity, ds:hasPopulationEntity, ds:hasConditionEntity, ds:hasParameterEntity))
+}
+ORDER BY ?assertion ?role

@@ -1,20 +1,22 @@
-# Step 0 — Reference EER Diagram & Ontology Overview
+# Step 0 — Unified EER Diagram & Ontology Overview
 
-This directory holds the upstream reference EER diagram from [`SDM-TIB/MahsaThesis-DigiStrucMed`](https://github.com/SDM-TIB/MahsaThesis-DigiStrucMed) (`EER/GuidelineEER.png`, commit `8bd24db`) alongside direct links to the ontology and Step 5 EER extension:
+This directory holds the upstream reference EER diagram from [`SDM-TIB/MahsaThesis-DigiStrucMed`](https://github.com/SDM-TIB/MahsaThesis-DigiStrucMed) (`EER/GuidelineEER.png`, commit `8bd24db`) **and** a complete, color-coded unified EER diagram showing every reused element vs. every Step 5 ontology addition:
 
-- **Upstream EER Diagram (Steps 1–4):** [`GuidelineEER.png`](GuidelineEER.png)
-- **Step 5 EER Extension (`Page → mentions → Entities → candidates → semantic types`):**
-  - Editable Draw.io source (shapes can be copied directly into the master diagram): [`../05-page-mentions/eer/step5_page_mentions_eer.drawio`](../05-page-mentions/eer/step5_page_mentions_eer.drawio)
-  - Vector SVG: [`../05-page-mentions/eer/step5_page_mentions_eer.svg`](../05-page-mentions/eer/step5_page_mentions_eer.svg)
-  - Rendered PNG: [`../05-page-mentions/eer/step5_page_mentions_eer.png`](../05-page-mentions/eer/step5_page_mentions_eer.png)
+- **Unified EER Diagram (Base Steps 1–4 in yellow/green/grey + Step 5 additions in red):**
+  - Rendered PNG: [`unified_guideline_eer_with_step5.png`](unified_guideline_eer_with_step5.png)
+  - Vector SVG: [`unified_guideline_eer_with_step5.svg`](unified_guideline_eer_with_step5.svg)
+  - Editable Draw.io source: [`unified_guideline_eer_with_step5.drawio`](unified_guideline_eer_with_step5.drawio)
+  - Generator script: [`build_unified_eer.py`](build_unified_eer.py)
+- **Upstream EER Diagram (Steps 1–4 original PNG):** [`GuidelineEER.png`](GuidelineEER.png)
+- **Standalone Step 5 Branch EER:** [`../05-page-mentions/eer/step5_page_mentions_eer.drawio`](../05-page-mentions/eer/step5_page_mentions_eer.drawio) · [`.svg`](../05-page-mentions/eer/step5_page_mentions_eer.svg) · [`.png`](../05-page-mentions/eer/step5_page_mentions_eer.png)
 - **Ontologies:**
   - Base ontology (Step 3, 23 Nov 2026): [`../step3-run/mahsa-2026-11-23/ds-ontology-tables.ttl`](../step3-run/mahsa-2026-11-23/ds-ontology-tables.ttl)
-  - Step 5 ontology extension (11 classes, 11 object properties, 35 datatype properties): [`../05-page-mentions/ontology/ds-ontology-page-mentions.ttl`](../05-page-mentions/ontology/ds-ontology-page-mentions.ttl)
+  - Step 5 ontology extension (+6 classes, +5 object properties, +9 datatype properties): [`../05-page-mentions/ontology/ds-ontology-page-mentions.ttl`](../05-page-mentions/ontology/ds-ontology-page-mentions.ttl)
 
-## Reference EER (`GuidelineEER.png`)
+## Unified EER Diagram (Existing Base vs. Step 5 Extensions)
+
+![Unified GuideLineKG EER with Step 5 Extensions](unified_guideline_eer_with_step5.png)
+
+## Original Reference EER (`GuidelineEER.png`)
 
 ![Upstream GuidelineEER](GuidelineEER.png)
-
-## Step 5 Extension EER (`step5_page_mentions_eer.png`)
-
-![Step 5 Page Mentions EER](../05-page-mentions/eer/step5_page_mentions_eer.png)

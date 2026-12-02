@@ -1,0 +1,150 @@
+@prefix ds: <http://digistrucmed.org/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+# Extension of ds-ontology-tables.ttl for the page mentions and their
+# concepts (the "Page -> mentions" subtree of the EER diagram, which
+# ds-ontology-tables.ttl leaves out of scope).
+#
+# The extension models the result of the concept linking: a mention on
+# a page and, per terminology, the one concept it was linked to. A UMLS
+# concept is stated with ds:hasAcceptedUmlsConcept of
+# ds-ontology-tables.ttl, a concept of SNOMED CT, MeSH, RxNorm, LOINC
+# or Wikidata with ds:hasAcceptedConcept. How the linking got there
+# (retrieved candidates, ranks, scores, single decisions) is not part
+# of this ontology.
+#
+# Reused from ds-ontology-tables.ttl without change:
+#   classes     ds:Page, ds:Guideline, ds:Mention, ds:TextUnit,
+#               ds:ExtractedEntity, ds:UMLSConcept, ds:WikidataEntity
+#   properties  ds:hasPage, ds:pageId, ds:pageNumber, ds:charStart,
+#               ds:charEnd, ds:hasAcceptedUmlsConcept, ds:umlsCui,
+#               ds:umlsCanonicalName, ds:wikidataId, ds:title, ds:date,
+#               ds:doi, ds:documentKey
+# Everything below is new. Nothing of the base ontology is redefined,
+# and no statement is made about a term of the base ontology.
+#################################################################
+
+<http://digistrucmed.org/ontology/page-mentions> a owl:Ontology ;
+    rdfs:label "DigiStrucMed guideline ontology: page mentions and their concepts"@en ;
+    rdfs:comment "Classes and properties for the guideline pages with their text, the mentions on them, the concepts of SNOMED CT, MeSH, RxNorm and LOINC these mentions were linked to, the UMLS semantic types of their UMLS concepts, and the alignment of the mentions with the entities of the Level-4 extraction."@en .
+
+#################################################################
+# Classes
+#################################################################
+
+ds:PageMention a owl:Class ;
+    rdfs:subClassOf ds:Mention ;
+    rdfs:label "Page Mention"@en ;
+    rdfs:comment "A span of text on a guideline page that names a clinical concept. rdfs:label is the text of the span between ds:charStart and ds:charEnd (end exclusive). Unlike ds:ExtractedEntity it is not tied to a text unit of the extraction JSON; ds:inTextUnit and ds:alignedEntity connect it where an exact alignment exists."@en .
+
+ds:SnomedConcept a owl:Class ;
+    rdfs:label "SNOMED CT Concept"@en ;
+    rdfs:comment "A concept of SNOMED CT. ds:conceptCode is its SNOMED CT identifier, rdfs:label its name."@en .
+
+ds:MeshConcept a owl:Class ;
+    rdfs:label "MeSH Concept"@en ;
+    rdfs:comment "A descriptor or supplementary concept of MeSH. ds:conceptCode is its MeSH identifier, rdfs:label its name."@en .
+
+ds:RxNormConcept a owl:Class ;
+    rdfs:label "RxNorm Concept"@en ;
+    rdfs:comment "A concept of RxNorm. ds:conceptCode is its RxCUI, rdfs:label its name."@en .
+
+ds:LoincConcept a owl:Class ;
+    rdfs:label "LOINC Concept"@en ;
+    rdfs:comment "A concept of LOINC. ds:conceptCode is its LOINC code, rdfs:label its name."@en .
+
+ds:UMLSSemanticType a owl:Class ;
+    rdfs:label "UMLS Semantic Type"@en ;
+    rdfs:comment "A semantic type of the UMLS Semantic Network, for example T061 Therapeutic or Preventive Procedure. rdfs:label is its name. The types attribute in the EER diagram."@en .
+
+#################################################################
+# Object properties
+#################################################################
+
+ds:hasPageMention a owl:ObjectProperty ;
+    rdfs:domain ds:Page ;
+    rdfs:range ds:PageMention ;
+    rdfs:label "has page mention"@en ;
+    rdfs:comment "A page and a mention on it. ds:hasMention is not used here because its domain is ds:SemanticUnit."@en .
+
+ds:inTextUnit a owl:ObjectProperty ;
+    rdfs:domain ds:PageMention ;
+    rdfs:range ds:TextUnit ;
+    rdfs:label "in text unit"@en ;
+    rdfs:comment "The text unit of the Level-4 extraction that contains the mention. Stated where the mention matches an extracted entity of that text unit exactly (same text, same span)."@en .
+
+ds:alignedEntity a owl:ObjectProperty ;
+    rdfs:domain ds:PageMention ;
+    rdfs:range ds:ExtractedEntity ;
+    rdfs:label "aligned entity"@en ;
+    rdfs:comment "The extracted entity of the Level-4 extraction that is the same span of text as the page mention."@en .
+
+ds:hasAcceptedConcept a owl:ObjectProperty ;
+    rdfs:domain ds:PageMention ;
+    rdfs:label "has accepted concept"@en ;
+    rdfs:comment "A mention and the one concept of SNOMED CT, MeSH, RxNorm, LOINC or Wikidata that the concept linking selected for it: a ds:SnomedConcept, ds:MeshConcept, ds:RxNormConcept, ds:LoincConcept or ds:WikidataEntity. A mention has at most one accepted concept per terminology. The UMLS concept of a mention is stated with ds:hasAcceptedUmlsConcept of ds-ontology-tables.ttl."@en .
+
+ds:hasSemanticType a owl:ObjectProperty ;
+    rdfs:domain ds:UMLSConcept ;
+    rdfs:range ds:UMLSSemanticType ;
+    rdfs:label "has semantic type"@en ;
+    rdfs:comment "A UMLS concept and one of its semantic types. A concept can have several."@en .
+
+#################################################################
+# Datatype properties
+#################################################################
+
+ds:pageText a owl:DatatypeProperty ;
+    rdfs:domain ds:Page ;
+    rdfs:range xsd:string ;
+    rdfs:label "page text"@en ;
+    rdfs:comment "The text of the page as transcribed. ds:charStart and ds:charEnd of a ds:PageMention count Unicode characters of this text, the end exclusive. Where the page has markup between the offsets, the text of the mention (rdfs:label) has blanks in its place."@en .
+
+ds:conceptCode a owl:DatatypeProperty ;
+    rdfs:range xsd:string ;
+    rdfs:label "concept code"@en ;
+    rdfs:comment "The identifier of a ds:SnomedConcept, ds:MeshConcept, ds:RxNormConcept or ds:LoincConcept in its terminology."@en .
+
+ds:semanticTypeId a owl:DatatypeProperty ;
+    rdfs:domain ds:UMLSSemanticType ;
+    rdfs:range xsd:string ;
+    rdfs:label "semantic type id"@en ;
+    rdfs:comment "The identifier of the semantic type in UMLS (TUI), for example T061."@en .
+
+ds:issuingBody a owl:DatatypeProperty ;
+    rdfs:domain ds:Guideline ;
+    rdfs:range xsd:string ;
+    rdfs:label "issuing body"@en ;
+    rdfs:comment "The society or organisation that issued the guideline document."@en .
+
+ds:documentType a owl:DatatypeProperty ;
+    rdfs:domain ds:Guideline ;
+    rdfs:range xsd:string ;
+    rdfs:label "document type"@en .
+
+ds:documentLanguage a owl:DatatypeProperty ;
+    rdfs:domain ds:Guideline ;
+    rdfs:range xsd:string ;
+    rdfs:label "document language"@en ;
+    rdfs:comment "A language of the guideline document, as a two-letter code; repeated for a document in more than one language. ds:language of ds-ontology-tables.ttl is not used because its domain is ds:SemanticUnit."@en .
+
+ds:firstAuthor a owl:DatatypeProperty ;
+    rdfs:domain ds:Guideline ;
+    rdfs:range xsd:string ;
+    rdfs:label "first author"@en .
+
+ds:topic a owl:DatatypeProperty ;
+    rdfs:domain ds:Guideline ;
+    rdfs:range xsd:string ;
+    rdfs:label "topic"@en ;
+    rdfs:comment "The clinical topic of the guideline document in a few words."@en .
+
+ds:updatesText a owl:DatatypeProperty ;
+    rdfs:domain ds:Guideline ;
+    rdfs:range xsd:string ;
+    rdfs:label "updates"@en ;
+    rdfs:comment "The earlier document that the guideline document says it updates or supersedes, as named there."@en .

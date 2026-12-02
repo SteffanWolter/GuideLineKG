@@ -1,0 +1,54 @@
+@prefix rr:      <http://www.w3.org/ns/r2rml#> .
+@prefix rml:     <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql:      <http://semweb.mmlab.be/ns/ql#> .
+@prefix ds:      <http://digistrucmed.org/> .
+@prefix rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+# The concepts that the mentions of mapping-page-mentions.rml.ttl were linked to, and the semantic types of the UMLS
+# concepts.
+#
+# Sources: data/concepts_umls.csv and data/concepts_wikidata.csv (concept_ns, code, label) and data/concepts_coded.csv
+# (concept_ns, code, concept_class, label), written by src/stage_from_graph.py;
+# data/concept_types.csv (concept_ns, code, tui) and data/semantic_types.csv (tui, name), written by
+# src/stage_semantic_types.py.
+#   concept        http://digistrucmed.org/{concept_ns}/{code}    concept_ns = entity for a CUI or a Wikidata id, the IRI
+#                                                                 step 2 writes for them; snomed, mesh, rxnorm or loinc
+#   semantic type  http://digistrucmed.org/semantic-type/{tui}
+#################################################################
+
+# ds:UMLSConcept with ds:umlsCui and ds:umlsCanonicalName, all three of ds-ontology-tables.ttl.
+<#UmlsConceptMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/concepts_umls.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/{concept_ns}/{code}" ; rr:class ds:UMLSConcept ] ;
+    rr:predicateObjectMap [ rr:predicate ds:umlsCui ; rr:objectMap [ rml:reference "code" ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:umlsCanonicalName ; rr:objectMap [ rml:reference "label" ] ] .
+
+# ds:WikidataEntity with ds:wikidataId, both of ds-ontology-tables.ttl, and its name.
+<#WikidataConceptMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/concepts_wikidata.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/{concept_ns}/{code}" ; rr:class ds:WikidataEntity ] ;
+    rr:predicateObjectMap [ rr:predicate ds:wikidataId ; rr:objectMap [ rml:reference "code" ] ] ;
+    rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "label" ] ] .
+
+# A concept of SNOMED CT, MeSH, RxNorm or LOINC: its class (concept_class), its code and its name.
+<#CodedConceptMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/concepts_coded.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/{concept_ns}/{code}" ] ;
+    rr:predicateObjectMap [ rr:predicate rdf:type ; rr:objectMap [ rr:template "http://digistrucmed.org/{concept_class}" ; rr:termType rr:IRI ] ] ;
+    rr:predicateObjectMap [ rr:predicate ds:conceptCode ; rr:objectMap [ rml:reference "code" ] ] ;
+    rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "label" ] ] .
+
+# The UMLS semantic types of a UMLS concept (the "types" in the EER diagram).
+<#ConceptSemanticTypeMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/concept_types.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/{concept_ns}/{code}" ] ;
+    rr:predicateObjectMap [ rr:predicate ds:hasSemanticType ; rr:objectMap [ rr:template "http://digistrucmed.org/semantic-type/{tui}" ; rr:termType rr:IRI ] ] .
+
+<#SemanticTypeMap> a rr:TriplesMap ;
+    rml:logicalSource [ rml:source "data/semantic_types.csv" ; rml:referenceFormulation ql:CSV ] ;
+    rr:subjectMap [ rr:template "http://digistrucmed.org/semantic-type/{tui}" ; rr:class ds:UMLSSemanticType ] ;
+    rr:predicateObjectMap [ rr:predicate ds:semanticTypeId ; rr:objectMap [ rml:reference "tui" ] ] ;
+    rr:predicateObjectMap [ rr:predicate rdfs:label ; rr:objectMap [ rml:reference "name" ] ] .

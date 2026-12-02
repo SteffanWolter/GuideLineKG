@@ -1,0 +1,10 @@
+{
+ "semantic_units": 3264,
+ "text_units": 33477,
+ "entities": 111643,
+ "normative_assertions": 35298,
+ "source_grade_records": 11110,
+ "factual_relations": 19487,
+ "guideline_documents": 204,
+ "semantic_units_with_document_key": 3264
+}

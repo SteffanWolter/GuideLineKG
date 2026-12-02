@@ -1,0 +1,8 @@
+# How many mentions have a concept in each terminology, and how many different concepts that are.
+PREFIX ds: <http://digistrucmed.org/>
+SELECT ?class (COUNT(?mention) AS ?mentions) (COUNT(DISTINCT ?concept) AS ?concepts) WHERE {
+  ?mention ds:hasAcceptedUmlsConcept|ds:hasAcceptedConcept ?concept .
+  ?concept a ?class .
+}
+GROUP BY ?class
+ORDER BY DESC(?mentions)
